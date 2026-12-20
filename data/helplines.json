@@ -1,0 +1,198 @@
+{
+ "India": [
+  {
+   "number": "108",
+   "label": "Ambulance"
+  },
+  {
+   "number": "100",
+   "label": "Police"
+  },
+  {
+   "number": "101",
+   "label": "Fire"
+  }
+ ],
+ "Pakistan": [
+  {
+   "number": "115",
+   "label": "Ambulance"
+  },
+  {
+   "number": "15",
+   "label": "Police"
+  },
+  {
+   "number": "16",
+   "label": "Fire"
+  }
+ ],
+ "UAE": [
+  {
+   "number": "998",
+   "label": "Ambulance"
+  },
+  {
+   "number": "999",
+   "label": "Police"
+  },
+  {
+   "number": "997",
+   "label": "Fire"
+  }
+ ],
+ "Singapore": [
+  {
+   "number": "995",
+   "label": "Ambulance / Fire"
+  },
+  {
+   "number": "999",
+   "label": "Police"
+  }
+ ],
+ "Malaysia": [
+  {
+   "number": "999",
+   "label": "Ambulance / Police"
+  },
+  {
+   "number": "994",
+   "label": "Fire"
+  }
+ ],
+ "Thailand": [
+  {
+   "number": "1669",
+   "label": "Ambulance"
+  },
+  {
+   "number": "191",
+   "label": "Police"
+  },
+  {
+   "number": "199",
+   "label": "Fire"
+  }
+ ],
+ "Indonesia": [
+  {
+   "number": "118",
+   "label": "Ambulance"
+  },
+  {
+   "number": "110",
+   "label": "Police"
+  },
+  {
+   "number": "113",
+   "label": "Fire"
+  }
+ ],
+ "USA": [
+  {
+   "number": "911",
+   "label": "Ambulance / Police / Fire"
+  }
+ ],
+ "UK": [
+  {
+   "number": "999",
+   "label": "Ambulance / Police / Fire"
+  }
+ ],
+ "Australia": [
+  {
+   "number": "000",
+   "label": "Ambulance / Police / Fire"
+  }
+ ],
+ "Canada": [
+  {
+   "number": "911",
+   "label": "Ambulance / Police / Fire"
+  }
+ ],
+ "Kenya": [
+  {
+   "number": "999",
+   "label": "Ambulance / Police / Fire"
+  }
+ ],
+ "Nigeria": [
+  {
+   "number": "112",
+   "label": "Ambulance / Police / Fire"
+  }
+ ],
+ "South Africa": [
+  {
+   "number": "10177",
+   "label": "Ambulance / Fire"
+  },
+  {
+   "number": "10111",
+   "label": "Police"
+  }
+ ],
+ "Qatar": [
+  {
+   "number": "999",
+   "label": "Ambulance / Police / Fire"
+  }
+ ],
+ "Egypt": [
+  {
+   "number": "123",
+   "label": "Ambulance"
+  },
+  {
+   "number": "122",
+   "label": "Police"
+  },
+  {
+   "number": "180",
+   "label": "Fire"
+  }
+ ],
+ "Philippines": [
+  {
+   "number": "911",
+   "label": "Ambulance / Police / Fire"
+  }
+ ],
+ "Japan": [
+  {
+   "number": "119",
+   "label": "Ambulance / Fire"
+  },
+  {
+   "number": "110",
+   "label": "Police"
+  }
+ ],
+ "Germany": [
+  {
+   "number": "112",
+   "label": "Ambulance / Fire"
+  },
+  {
+   "number": "110",
+   "label": "Police"
+  }
+ ],
+ "France": [
+  {
+   "number": "15",
+   "label": "Ambulance"
+  },
+  {
+   "number": "17",
+   "label": "Police"
+  },
+  {
+   "number": "18",
+   "label": "Fire"
+  }
+ ]
+}

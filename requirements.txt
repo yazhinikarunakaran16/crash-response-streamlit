@@ -1,7 +1,7 @@
 streamlit
-folium
 streamlit-folium
-streamlit-js-eval
+folium
 requests
-numpy
-pandas
+streamlit-js-eval
+streamlit-mic-recorder
+gTTS

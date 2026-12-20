@@ -45,6 +45,7 @@ ss.setdefault("loc_set", False)
 ss.setdefault("contact", "")
 ss.setdefault("ai_chat_history", [])
 ss.setdefault("last_tts_audio", None)
+ss.setdefault("last_tts_text", "")
 ss.setdefault("last_tts_language", "en")
 ss.setdefault("show_ai_audio", False)
 ss.setdefault("show_admin_panel", False)
@@ -108,21 +109,20 @@ section[data-testid="stSidebar"] > div { width: 340px !important; }
 </style>
 """, unsafe_allow_html=True)
 
-# ---------------------------- TOP-LEFT PROFILE / ADMIN ENTRY ----------------------------
-profile_col, spacer_col = st.columns([1.4, 8.6])
-with profile_col:
-    if st.button("👤 Admin", key="open_admin_profile", help="Open the private admin dashboard"):
+# ---------------------------- TOP BAR: ADMIN + THEME ----------------------------
+if "site_theme" not in st.session_state:
+    st.session_state.site_theme = "Light"
+
+admin_col, top_spacer, theme_col = st.columns([1.15, 7.3, 1.55], gap="small")
+with admin_col:
+    if st.button("👤 Admin", key="open_admin_profile", help="Open the private admin dashboard", use_container_width=True):
         # Always open the dashboard; closing is handled from inside the sidebar.
         ss.show_admin_panel = True
         st.rerun()
 
-# ---------------------------- THEME TOGGLE ----------------------------
-if "site_theme" not in st.session_state:
-    st.session_state.site_theme = "Light"
-toggle_spacer, toggle_button = st.columns([18, 1])
-with toggle_button:
+with theme_col:
     icon = "🌙 Dark mode" if st.session_state.site_theme == "Light" else "☀️ Light mode"
-    if st.button(icon, key="theme_toggle", help="Switch between light and dark mode"):
+    if st.button(icon, key="theme_toggle", help="Switch between light and dark mode", use_container_width=True):
         st.session_state.site_theme = "Dark" if st.session_state.site_theme == "Light" else "Light"
         st.rerun()
 
@@ -389,6 +389,60 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
+
+# ---------------------------- FORM BUTTON CONTRAST FIX ----------------------------
+if st.session_state.site_theme == "Dark":
+    st.markdown("""
+    <style>
+    .stApp div[data-testid="stFormSubmitButton"] button {
+        background: #f4f6fa !important;
+        color: #111827 !important;
+        -webkit-text-fill-color: #111827 !important;
+        border: 1px solid #f4f6fa !important;
+        border-radius: 11px !important;
+        font-weight: 700 !important;
+        min-height: 44px !important;
+        opacity: 1 !important;
+    }
+    .stApp div[data-testid="stFormSubmitButton"] button p,
+    .stApp div[data-testid="stFormSubmitButton"] button span {
+        color: #111827 !important;
+        -webkit-text-fill-color: #111827 !important;
+        opacity: 1 !important;
+    }
+    .stApp div[data-testid="stFormSubmitButton"] button:hover {
+        background: #dce3ed !important;
+        border-color: #dce3ed !important;
+    }
+    </style>
+    """, unsafe_allow_html=True)
+else:
+    st.markdown("""
+    <style>
+    .stApp div[data-testid="stFormSubmitButton"] button {
+        background: #172033 !important;
+        color: #ffffff !important;
+        -webkit-text-fill-color: #ffffff !important;
+        border: 1px solid #172033 !important;
+        border-radius: 11px !important;
+        font-weight: 700 !important;
+        min-height: 44px !important;
+        opacity: 1 !important;
+    }
+    .stApp div[data-testid="stFormSubmitButton"] button p,
+    .stApp div[data-testid="stFormSubmitButton"] button span {
+        color: #ffffff !important;
+        -webkit-text-fill-color: #ffffff !important;
+        opacity: 1 !important;
+    }
+    .stApp div[data-testid="stFormSubmitButton"] button:hover {
+        background: #303d55 !important;
+        border-color: #303d55 !important;
+    }
+    </style>
+    """, unsafe_allow_html=True)
+
+
 # ---------------------------- ADMIN BUTTON CONTRAST FIX ----------------------------
 st.markdown("""
 <style>
@@ -417,6 +471,34 @@ st.markdown("""
     background: #eef3fa !important;
     border-color: #94a3b8 !important;
 }
+</style>
+""", unsafe_allow_html=True)
+
+# ---------------------------- MONOCHROME BRAND + CLEAN ALERTS ----------------------------
+if st.session_state.site_theme == "Dark":
+    alert_bg, alert_text, alert_border = "#182438", "#e7edf6", "#34445b"
+    brand_text = "#ffffff"
+else:
+    alert_bg, alert_text, alert_border = "#ffffff", "#172033", "#dce3ed"
+    brand_text = "#172033"
+st.markdown(f"""
+<style>
+/* Keep the brand as clean text, not a coloured card or banner. */
+.roadguard-wordmark {{color:{brand_text} !important; -webkit-text-fill-color:{brand_text} !important;}}
+/* Replace yellow Streamlit warning/info cards with neutral monochrome surfaces. */
+.stApp [data-testid="stAlert"] {{
+    background:{alert_bg} !important; color:{alert_text} !important;
+    border:1px solid {alert_border} !important; border-radius:13px !important;
+    box-shadow:none !important;
+}}
+.stApp [data-testid="stAlert"] * {{color:{alert_text} !important; -webkit-text-fill-color:{alert_text} !important;}}
+.stApp .info-strip {{
+    background:{alert_bg} !important; color:{alert_text} !important;
+    border:1px solid {alert_border} !important;
+}}
+.stApp .info-strip * {{color:{alert_text} !important;}}
+/* Place the theme switch at the far right of the top bar. */
+.stApp .st-key-theme_toggle {{margin-left:auto !important;}}
 </style>
 """, unsafe_allow_html=True)
 
@@ -557,26 +639,20 @@ def geocode(place, code):
 ROAD_GUARD_LOGO_B64 = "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"
 st.markdown("""
 <style>
-.roadguard-logo-image {
-    display: block;
-    width: 442px;
-    max-width: 100%;
-    height: auto;
-    object-fit: contain;
-    margin: 8px 0 26px 0;
+.roadguard-wordmark {
+    display: flex; align-items: center; justify-content: center; gap: 12px;
+    width: 100%; text-align: center;
+    margin: 10px auto 28px; padding: 0;
+    font-family: Manrope, sans-serif; font-size: clamp(30px, 4vw, 44px);
+    font-weight: 800; letter-spacing: -1.2px; line-height: 1.1;
+    color: #172033; background: transparent; border: 0; box-shadow: none;
 }
+.roadguard-wordmark .wordmark-icon {font-size: 34px; line-height: 1;}
+[data-theme="dark"] .roadguard-wordmark {color: #ffffff;}
+@media (max-width: 600px) {.roadguard-wordmark {font-size: 32px;}}
 </style>
-<img class="roadguard-logo-image"
-     src="data:image/webp;base64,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"
-     alt="Road Guard">
+<div class="roadguard-wordmark"><span class="wordmark-icon">🚘</span><span>ROAD GUARD</span></div>
 """, unsafe_allow_html=True)
-
-# ---------------------------- CENTRED EMERGENCY CALL ----------------------------
-# The separate "Need immediate emergency assistance?" information box is removed.
-# Keep the 112 call action centred and prominent on the home page.
-call_left, call_center, call_right = st.columns([1, 1.6, 1], gap="large")
-with call_center:
-    st.link_button("☎  EMERGENCY CALL — 112", "tel:112", use_container_width=True)
 
 # ---------------------------- LOCATION ----------------------------
 st.markdown('<div class="section-head"><div><h2>Find help around you</h2><p>Choose your location to see nearby emergency facilities.</p></div></div>', unsafe_allow_html=True)
@@ -698,12 +774,6 @@ for hospital in nearby("hospital", 20):
     nearby_hospitals.append(hospital)
 
 st.markdown('<div class="section-head"><div><h2>Crash response workspace</h2><p>Simulation and information-capture tools for the student prototype.</p></div></div>', unsafe_allow_html=True)
-st.warning(
-    "Prototype only. Crash signals are simulated, facility readiness is not live-verified, "
-    "and this website does not send alerts or dispatch emergency services. "
-    "In India, call 112 for an immediate emergency."
-)
-
 (
     detection_tab, alert_tab, routing_tab,
     responder_tab, trauma_tab, vehicle_tab
@@ -1130,14 +1200,8 @@ def ask_roadguard_ai(question, nearby_context, language_name):
         return None, f"Unexpected AI error: {str(exc)[:220]}"
 
 def make_speech_audio(text, language_code):
-    if not HAS_TTS or not text:
-        return None
-    # gTTS supports Tamil with language code "ta".
-    audio_buffer = BytesIO()
-    gTTS(text=text, lang=language_code, slow=False).write_to_fp(audio_buffer)
-    audio_buffer.seek(0)
-    audio_data = audio_buffer.getvalue()
-    return audio_data or None
+    # Browser speech synthesis is used for faster voice playback; no MP3 download needed.
+    return None
 
 def classify_question_intent(question):
     q = question.lower()
@@ -1217,8 +1281,8 @@ with st.container(border=True):
         try:
             voice_question = speech_to_text(
                 language=speech_code,
-                start_prompt="Start recording",
-                stop_prompt="Stop recording",
+                start_prompt="🎙️",
+                stop_prompt="⏹️",
                 just_once=True,
                 key=f"roadguard_voice_{selected_language}"
             )
@@ -1229,10 +1293,16 @@ with st.container(border=True):
     else:
         st.info("Voice input package is not installed. Run: py -m pip install streamlit-mic-recorder")
 
+    # Keep the speaker control visible before the user sends a question.
+    # It becomes active automatically after an AI reply has been generated.
+    speaker_placeholder = st.empty()
+
     typed_question = st.chat_input("Type your question here...")
     question = voice_question or typed_question or sample_question
 
     if question:
+        # Do not let the speaker replay an older answer while a new one is being prepared.
+        ss.last_tts_audio = None
         log_event("ai_question", classify_question_intent(question), "question category only")
         ss.ai_chat_history.append({"role": "user", "content": question})
         with st.chat_message("user"):
@@ -1248,61 +1318,58 @@ with st.container(border=True):
             with st.chat_message("assistant"):
                 st.markdown(answer)
 
-            if HAS_TTS:
-                try:
-                    audio_bytes = make_speech_audio(answer, tts_code)
-                    if audio_bytes:
-                        ss.last_tts_audio = audio_bytes
-                        ss.last_tts_language = selected_language
-                except Exception as exc:
-                    st.warning(f"Voice output could not be generated: {str(exc)[:160]}")
-            else:
-                st.caption("For spoken replies, install gTTS using: py -m pip install gTTS")
+            # Store the text immediately. Browser speech synthesis speaks it without
+            # waiting for a separate text-to-speech network request.
+            ss.last_tts_text = answer
+            ss.last_tts_language = selected_language
 
-    # Play the latest AI response from a real browser click.
-    # This avoids st.audio(key=...), which Streamlit does not support.
-    if ss.last_tts_audio:
-        audio_b64 = base64.b64encode(ss.last_tts_audio).decode("ascii")
-        st.markdown(f"**🔊 Latest answer — {ss.last_tts_language}**")
-        components.html(
-            f"""
-            <div style="font-family:Arial,sans-serif;display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
-              <button id="roadGuardPlayButton"
-                style="background:#e5484d;color:#fff;border:0;border-radius:10px;padding:12px 18px;font-weight:700;cursor:pointer;">
-                🔊 Speak answer
-              </button>
-              <span id="roadGuardAudioStatus" style="font-size:13px;color:#687386;">
-                Tap to hear the latest AI answer.
-              </span>
-              <audio id="roadGuardAudio" preload="auto"
-                src="data:audio/mp3;base64,{audio_b64}"></audio>
-            </div>
-            <script>
-              const playButton = document.getElementById("roadGuardPlayButton");
-              const audioPlayer = document.getElementById("roadGuardAudio");
-              const audioStatus = document.getElementById("roadGuardAudioStatus");
-              playButton.addEventListener("click", async () => {{
-                try {{
-                  audioPlayer.currentTime = 0;
-                  await audioPlayer.play();
-                  audioStatus.textContent = "Playing…";
-                }} catch (error) {{
-                  audioStatus.textContent = "Playback blocked. Check browser audio permissions.";
-                }}
-              }});
-              audioPlayer.addEventListener("ended", () => {{
-                audioStatus.textContent = "Finished. Tap Speak answer to replay.";
-              }});
-            </script>
-            """,
-            height=72,
-        )
-    elif not HAS_TTS:
-        st.info("AI voice output package is missing. Add gTTS to requirements.txt and redeploy.")
+    # Speaker control is always visible; browser-native speech avoids slow gTTS generation.
+    if ss.ai_chat_history and ss.ai_chat_history[-1].get("role") == "assistant":
+        latest_answer = ss.ai_chat_history[-1].get("content", "")
+        import json
+        answer_js = json.dumps(latest_answer, ensure_ascii=False)
+        voice_lang = {"English": "en-IN", "தமிழ்": "ta-IN", "हिन्दी": "hi-IN"}.get(selected_language, "en-IN")
+        with speaker_placeholder:
+            components.html(
+                f"""
+                <div style="display:flex;align-items:center;gap:10px;font-family:Arial,sans-serif;">
+                  <button id="roadGuardSpeak" aria-label="Speak latest AI answer"
+                    style="background:#202124;color:#fff;border:0;border-radius:50%;width:46px;height:46px;font-size:21px;cursor:pointer;">🔊</button>
+                  <span id="roadGuardSpeakStatus" style="font-size:13px;color:var(--text-color,#687386);">Tap to hear the latest answer</span>
+                </div>
+                <script>
+                  const speakButton = document.getElementById('roadGuardSpeak');
+                  const status = document.getElementById('roadGuardSpeakStatus');
+                  const answerText = {answer_js};
+                  speakButton.addEventListener('click', () => {{
+                    if (!('speechSynthesis' in window)) {{ status.textContent = 'Voice playback is not supported in this browser.'; return; }}
+                    window.speechSynthesis.cancel();
+                    const utterance = new SpeechSynthesisUtterance(answerText);
+                    utterance.lang = '{voice_lang}';
+                    utterance.rate = 1;
+                    utterance.onstart = () => status.textContent = 'Playing…';
+                    utterance.onend = () => status.textContent = 'Finished. Tap to replay.';
+                    utterance.onerror = () => status.textContent = 'Voice playback unavailable.';
+                    window.speechSynthesis.speak(utterance);
+                  }});
+                </script>
+                """,
+                height=60,
+            )
+    else:
+        with speaker_placeholder:
+            st.markdown(
+                "<button disabled title='The speaker becomes active after the AI answers' "
+                "style='background:#aeb6c2;color:#fff;border:0;border-radius:50%;width:46px;height:46px;"
+                "font-size:21px;cursor:not-allowed;opacity:.75;'>🔊</button> "
+                "<span style='font-size:13px;color:#687386;'>Speaker is ready — ask a question to enable it.</span>",
+                unsafe_allow_html=True,
+            )
 
     if st.button("Clear chat", key="roadguard_clear_chat"):
         ss.ai_chat_history = []
         ss.last_tts_audio = None
+        ss.last_tts_text = ""
         ss.last_tts_language = "en"
         ss.show_ai_audio = False
         st.rerun()
@@ -1466,6 +1533,5 @@ if ss.get("show_admin_panel", False):
                 except Exception as exc:
                     st.error(f"Could not load analytics: {str(exc)[:180]}")
 st.markdown("""
-<div class="info-strip"><b>Important:</b> Road Guard is a student prototype. Location and facility details depend on device permission and the supplied dataset. Distances are estimates; phone numbers and service availability must be verified. This app does not confirm a crash or dispatch emergency teams.</div>
 <div style="text-align:center;color:#8993a2;font-size:12px;padding:12px 0 0">ROAD GUARD · Emergency response support</div>
 """, unsafe_allow_html=True)

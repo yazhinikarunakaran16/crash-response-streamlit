@@ -1,0 +1,506 @@
+﻿Country,State,City,Category,Name,Phone,Address,Latitude,Longitude,Verified,Source
+India,Tamil Nadu,Chennai,Hospital,Apollo Hospitals Greams Road,04428293333,"21 Greams Lane, Thousand Lights, Chennai 600006",13.063200,80.254800,NO,Original upload (unverified)
+India,Tamil Nadu,Chennai,Hospital,MIOT International Hospital,04422490000,"4/112 Mount Poonamallee Road, Manapakkam, Chennai 600089",13.010500,80.169400,NO,Original upload (unverified)
+India,Tamil Nadu,Chennai,Hospital,Fortis Malar Hospital,04442892222,"52 1st Main Road, Gandhi Nagar, Adyar, Chennai 600020",13.001800,80.256700,NO,Original upload (unverified)
+India,Tamil Nadu,Chennai,Hospital,Sri Ramachandra Medical Centre,04445928000,"No. 1 Ramachandra Nagar, Porur, Chennai 600116",13.033600,80.157200,NO,Original upload (unverified)
+India,Tamil Nadu,Chennai,Hospital,Kauvery Hospital Alwarpet,04440001234,"15 Seethammal Colony, Alwarpet, Chennai 600018",13.033900,80.248700,NO,Original upload (unverified)
+India,Tamil Nadu,Chennai,Ambulance,108 Emergency Ambulance Chennai North,108,"EMRI Station, Park Town, Chennai 600003",13.083500,80.275800,NO,Original upload (unverified)
+India,Tamil Nadu,Chennai,Ambulance,Ziqitza Healthcare Chennai,04445454545,"42 Sterling Road, Nungambakkam, Chennai 600034",13.057800,80.244600,NO,Original upload (unverified)
+India,Tamil Nadu,Chennai,Ambulance,Apollo Reach Ambulance Chennai,04428296000,"21 Greams Lane, Thousand Lights, Chennai 600006",13.063200,80.254800,NO,Original upload (unverified)
+India,Tamil Nadu,Chennai,Ambulance,GVK EMRI Ambulance Chennai South,108,"EMRI Base, Tambaram, Chennai 600045",12.924900,80.114400,NO,Original upload (unverified)
+India,Tamil Nadu,Chennai,Police,Adyar Police Station,04424413300,"1 Adyar Riverside Road, Adyar, Chennai 600020",13.001200,80.257900,NO,Original upload (unverified)
+India,Tamil Nadu,Chennai,Police,T Nagar Police Station,04424341900,"40 Thyagaraya Road, T Nagar, Chennai 600017",13.040600,80.233800,NO,Original upload (unverified)
+India,Tamil Nadu,Chennai,Police,Anna Nagar Police Station,04426164100,"Plot 1, 2nd Avenue, Anna Nagar, Chennai 600040",13.089700,80.209500,NO,Original upload (unverified)
+India,Tamil Nadu,Chennai,Police,Egmore Police Station,04428194100,"13 Pantheon Road, Egmore, Chennai 600008",13.076100,80.260800,NO,Original upload (unverified)
+India,Tamil Nadu,Chennai,Police,Kodambakkam Police Station,04424744100,"95 Kodambakkam High Road, Chennai 600024",13.053000,80.222100,NO,Original upload (unverified)
+India,Tamil Nadu,Chennai,Fire Station,Chennai Fire & Rescue Services Guindy,04422351101,"Guindy Industrial Estate, Guindy, Chennai 600032",13.010200,80.211600,NO,Original upload (unverified)
+India,Tamil Nadu,Chennai,Fire Station,Chennai Fire Station Royapettah,04428523101,"11 Royapettah High Road, Chennai 600014",13.057900,80.266500,NO,Original upload (unverified)
+India,Tamil Nadu,Chennai,Fire Station,Chennai Fire Station Anna Nagar,04426151101,"2nd Avenue, Anna Nagar, Chennai 600040",13.086400,80.211800,NO,Original upload (unverified)
+India,Tamil Nadu,Chennai,Fire Station,Chennai Fire Station Tambaram,04422270101,"GST Road, Tambaram, Chennai 600045",12.921300,80.116200,NO,Original upload (unverified)
+India,Tamil Nadu,Chennai,Rescue Service,NDRF 11th Battalion Chennai,04428190000,"Mugalivakkam, Chennai 600125",13.025700,80.166700,NO,Original upload (unverified)
+India,Tamil Nadu,Chennai,Rescue Service,Tamil Nadu Fire & Rescue Urban Search,04422351100,"TNFRS HQ, Poonamallee High Road, Chennai 600010",13.071400,80.238700,NO,Original upload (unverified)
+India,Tamil Nadu,Chennai,Rescue Service,Chennai City Disaster Response,04425384400,"Ripon Building, Park Town, Chennai 600003",13.082600,80.274700,NO,Original upload (unverified)
+India,Tamil Nadu,Chennai,Rescue Service,Indian Coast Guard District HQ Chennai,04425221200,"Royapuram Harbour, Chennai 600013",13.115500,80.293400,NO,Original upload (unverified)
+India,Tamil Nadu,Chennai,Tow Service,Chennai 24x7 Vehicle Towing,09841100200,"12 Anna Salai, Chennai 600002",13.065800,80.256200,NO,Original upload (unverified)
+India,Tamil Nadu,Chennai,Tow Service,Vijay Breakdown Service,09884456789,"Plot 5 SIDCO Industrial Estate, Ambattur, Chennai 600098",13.114700,80.162300,NO,Original upload (unverified)
+India,Tamil Nadu,Chennai,Tow Service,Highway Rescue Towing Chennai,09791234567,"78 GST Road, Chrompet, Chennai 600044",12.946300,80.140100,NO,Original upload (unverified)
+India,Tamil Nadu,Chennai,Tow Service,Metro Towing & Recovery Chennai,09444987654,"33 Poonamallee High Road, Nungambakkam, Chennai 600034",13.059300,80.240700,NO,Original upload (unverified)
+India,Tamil Nadu,Chennai,Puncture Shop,Murugan Tyre Works Adyar,09841223344,"14 LB Road, Adyar, Chennai 600020",13.004600,80.255100,NO,Original upload (unverified)
+India,Tamil Nadu,Chennai,Puncture Shop,Senthil Tyre Service T Nagar,09444112233,"56 Usman Road, T Nagar, Chennai 600017",13.041200,80.232600,NO,Original upload (unverified)
+India,Tamil Nadu,Chennai,Puncture Shop,Rajan Puncture & Tyre Works,09789012345,"22 Anna Nagar East, Chennai 600102",13.091400,80.220700,NO,Original upload (unverified)
+India,Tamil Nadu,Chennai,Puncture Shop,Selvan Fast Tyre Repairs,09600123456,"Old Mahabalipuram Road, Sholinganallur, Chennai 600119",12.901000,80.227100,NO,Original upload (unverified)
+India,Tamil Nadu,Chennai,Vehicle Showroom,Sundaram Toyota Anna Salai,04443001000,"168 Anna Salai, Chennai 600002",13.059500,80.255800,NO,Original upload (unverified)
+India,Tamil Nadu,Chennai,Vehicle Showroom,Popular Vehicles Hyundai Chennai,04444400200,"Plot 7 Nelson Manickam Road, Aminjikarai, Chennai 600029",13.070300,80.222800,NO,Original upload (unverified)
+India,Tamil Nadu,Chennai,Vehicle Showroom,Tafe Access Honda Adyar,04424411000,"35 Sardar Patel Road, Adyar, Chennai 600020",13.006400,80.253700,NO,Original upload (unverified)
+India,Tamil Nadu,Chennai,Vehicle Showroom,KUN Tata Motors Chennai,04445451000,"95 Anna Salai, Chennai 600002",13.062700,80.257600,NO,Original upload (unverified)
+India,Tamil Nadu,Coimbatore,Hospital,G Kuppuswamy Naidu Memorial Hospital,04222212121,"Post Box 6327 Nethaji Road, Coimbatore 641001",11.014200,76.975500,NO,Original upload (unverified)
+India,Tamil Nadu,Coimbatore,Hospital,PSG Hospitals,04224570000,"Peelamedu, Coimbatore 641004",11.022400,77.027600,NO,Original upload (unverified)
+India,Tamil Nadu,Coimbatore,Hospital,Kovai Medical Center,04224291111,"99 Avanashi Road, Peelamedu, Coimbatore 641014",11.023600,77.027300,NO,Original upload (unverified)
+India,Tamil Nadu,Coimbatore,Hospital,Sri Ramakrishna Hospital,04222458000,"395 Sarojini Naicker Road, Coimbatore 641044",11.025800,76.946700,NO,Original upload (unverified)
+India,Tamil Nadu,Coimbatore,Hospital,Apollo Hospitals Coimbatore,04222044000,"320 Avinashi Road, Peelamedu, Coimbatore 641014",11.021800,77.023500,NO,Original upload (unverified)
+India,Tamil Nadu,Coimbatore,Ambulance,108 EMRI Ambulance Coimbatore,108,"EMRI Base Gandhipuram, Coimbatore 641012",11.018700,76.970300,NO,Original upload (unverified)
+India,Tamil Nadu,Coimbatore,Ambulance,Kovai EMRI Ambulance,04224596000,"99 Avanashi Road, Coimbatore 641014",11.023600,77.027300,NO,Original upload (unverified)
+India,Tamil Nadu,Coimbatore,Ambulance,GVK EMRI Coimbatore South,108,"Saravanampatti, Coimbatore 641035",11.072100,77.068300,NO,Original upload (unverified)
+India,Tamil Nadu,Coimbatore,Ambulance,Rescue Aid Ambulance Coimbatore,09843456789,"RS Puram, Coimbatore 641002",11.009200,76.952800,NO,Original upload (unverified)
+India,Tamil Nadu,Coimbatore,Police,Gandhipuram Police Station,04222222100,"Gandhipuram, Coimbatore 641012",11.018900,76.971200,NO,Original upload (unverified)
+India,Tamil Nadu,Coimbatore,Police,RS Puram Police Station,04222223100,"RS Puram, Coimbatore 641002",11.009700,76.953400,NO,Original upload (unverified)
+India,Tamil Nadu,Coimbatore,Police,Peelamedu Police Station,04222224100,"Avanashi Road, Peelamedu, Coimbatore 641004",11.021200,77.025700,NO,Original upload (unverified)
+India,Tamil Nadu,Coimbatore,Police,Singanallur Police Station,04222225100,"Trichy Road, Singanallur, Coimbatore 641005",10.996700,77.013200,NO,Original upload (unverified)
+India,Tamil Nadu,Coimbatore,Fire Station,Coimbatore Fire & Rescue HQ,04222301101,"Bharathi Park Road, Coimbatore 641043",11.016200,76.961400,NO,Original upload (unverified)
+India,Tamil Nadu,Coimbatore,Fire Station,Coimbatore Fire Station Peelamedu,04222302101,"Avanashi Road, Peelamedu, Coimbatore 641004",11.022700,77.026500,NO,Original upload (unverified)
+India,Tamil Nadu,Coimbatore,Fire Station,Coimbatore Fire Station Singanallur,04222303101,"Trichy Road, Singanallur, Coimbatore 641005",10.997800,77.014100,NO,Original upload (unverified)
+India,Tamil Nadu,Coimbatore,Fire Station,Coimbatore Fire Station Saravanampatti,04222304101,"Saravanampatti Main Road, Coimbatore 641035",11.071200,77.067600,NO,Original upload (unverified)
+India,Tamil Nadu,Coimbatore,Rescue Service,TNFRS Urban Rescue Coimbatore,04222301100,"Bharathi Park Road, Coimbatore 641043",11.016100,76.961200,NO,Original upload (unverified)
+India,Tamil Nadu,Coimbatore,Rescue Service,District Disaster Management Coimbatore,04222302300,"Collector Office, Race Course Road, Coimbatore 641018",11.014600,76.954200,NO,Original upload (unverified)
+India,Tamil Nadu,Coimbatore,Rescue Service,Coimbatore Mountain Rescue Team,09843567890,"Siruvani Road, Maruthamalai, Coimbatore 641402",11.070200,76.887100,NO,Original upload (unverified)
+India,Tamil Nadu,Coimbatore,Rescue Service,NDRF Response Unit Coimbatore,04222303400,"Near Airport, Peelamedu, Coimbatore 641014",11.028500,77.044200,NO,Original upload (unverified)
+India,Tamil Nadu,Coimbatore,Tow Service,Coimbatore Highway Towing,09842100200,"Avanashi Road, Coimbatore 641014",11.023000,77.019800,NO,Original upload (unverified)
+India,Tamil Nadu,Coimbatore,Tow Service,Trichy Road Breakdown Service,09843200300,"Trichy Road, Singanallur, Coimbatore 641005",10.998200,77.012700,NO,Original upload (unverified)
+India,Tamil Nadu,Coimbatore,Tow Service,Sakthi Vehicle Recovery,09876543210,"Mettupalayam Road, Coimbatore 641301",11.054200,76.938700,NO,Original upload (unverified)
+India,Tamil Nadu,Coimbatore,Tow Service,24Hr Towing Coimbatore,09600900800,"Bharathi Nagar, RS Puram, Coimbatore 641002",11.010100,76.955600,NO,Original upload (unverified)
+India,Tamil Nadu,Coimbatore,Puncture Shop,Vinayaga Tyre Works Gandhipuram,09842334455,"Nehru Street, Gandhipuram, Coimbatore 641012",11.019400,76.972800,NO,Original upload (unverified)
+India,Tamil Nadu,Coimbatore,Puncture Shop,Kumar Puncture Service RS Puram,09843445566,"Cross Cut Road, RS Puram, Coimbatore 641002",11.010600,76.951200,NO,Original upload (unverified)
+India,Tamil Nadu,Coimbatore,Puncture Shop,Lakshmi Tyre Repairs Peelamedu,09791556677,"Avanashi Road, Peelamedu, Coimbatore 641004",11.020800,77.024100,NO,Original upload (unverified)
+India,Tamil Nadu,Coimbatore,Puncture Shop,Speed Tyre Works Trichy Road,09600667788,"Trichy Road, Coimbatore 641005",10.999600,77.010900,NO,Original upload (unverified)
+India,Tamil Nadu,Coimbatore,Vehicle Showroom,Sri Sakthi Hyundai Coimbatore,04224001000,"100 Feet Road, Peelamedu, Coimbatore 641004",11.021600,77.025100,NO,Original upload (unverified)
+India,Tamil Nadu,Coimbatore,Vehicle Showroom,Lakshmi Toyota Coimbatore,04224002000,"Avinashi Road, Coimbatore 641014",11.022800,77.020400,NO,Original upload (unverified)
+India,Tamil Nadu,Coimbatore,Vehicle Showroom,Pon Mahindra Coimbatore,04224003000,"Cross Cut Road, RS Puram, Coimbatore 641002",11.011300,76.953700,NO,Original upload (unverified)
+India,Tamil Nadu,Coimbatore,Vehicle Showroom,Pinnacle Honda Coimbatore,04224004000,"Trichy Road, Singanallur, Coimbatore 641005",10.998900,77.011500,NO,Original upload (unverified)
+India,Karnataka,Bangalore,Hospital,Manipal Hospital HAL Airport Road,08025023456,"98 HAL Airport Road, Kodihalli, Bangalore 560008",12.963400,77.632700,NO,Original upload (unverified)
+India,Karnataka,Bangalore,Hospital,Narayana Health City Bommasandra,08027833333,"258/A Bommasandra Industrial Area, Bangalore 560099",12.822900,77.674500,NO,Original upload (unverified)
+India,Karnataka,Bangalore,Hospital,St John's Medical College Hospital,08025530724,"Sarjapur Road, Koramangala, Bangalore 560034",12.934700,77.622300,NO,Original upload (unverified)
+India,Karnataka,Bangalore,Hospital,Apollo Hospital Bannerghatta Road,08026304050,"154/11 Bannerghatta Road, Bangalore 560076",12.892400,77.595800,NO,Original upload (unverified)
+India,Karnataka,Bangalore,Hospital,Fortis Hospital Cunningham Road,08066214444,"14 Cunningham Road, Bangalore 560052",12.985100,77.597400,NO,Original upload (unverified)
+India,Karnataka,Bangalore,Ambulance,108 EMRI Ambulance Bangalore Central,108,"EMRI HQ, Miller Road, Bangalore 560052",12.983700,77.596600,NO,Original upload (unverified)
+India,Karnataka,Bangalore,Ambulance,Manipal Ambulance Services Bangalore,08025023456,"98 HAL Airport Road, Bangalore 560008",12.963400,77.632700,NO,Original upload (unverified)
+India,Karnataka,Bangalore,Ambulance,Narayana Ambulance Hoskote Road,08027833444,"Whitefield, Bangalore 560066",12.966800,77.749200,NO,Original upload (unverified)
+India,Karnataka,Bangalore,Ambulance,GVK EMRI Bangalore South,108,"Electronic City Phase 1, Bangalore 560100",12.848000,77.665600,NO,Original upload (unverified)
+India,Karnataka,Bangalore,Police,Cubbon Park Police Station,08022943100,"Cubbon Park, Bangalore 560001",12.979600,77.593700,NO,Original upload (unverified)
+India,Karnataka,Bangalore,Police,Koramangala Police Station,08025537100,"80 Feet Road, Koramangala, Bangalore 560034",12.938200,77.627800,NO,Original upload (unverified)
+India,Karnataka,Bangalore,Police,Whitefield Police Station,08028452100,"EPIP Zone, Whitefield, Bangalore 560066",12.968400,77.750100,NO,Original upload (unverified)
+India,Karnataka,Bangalore,Police,Electronic City Police Station,08028520100,"Electronic City Phase 2, Bangalore 560100",12.838600,77.661200,NO,Original upload (unverified)
+India,Karnataka,Bangalore,Police,Indiranagar Police Station,08025263100,"CMH Road, Indiranagar, Bangalore 560038",12.977800,77.640600,NO,Original upload (unverified)
+India,Karnataka,Bangalore,Fire Station,Karnataka Fire & Emergency Services HQ,08022943200,"Museum Road, Bangalore 560001",12.972100,77.606300,NO,Original upload (unverified)
+India,Karnataka,Bangalore,Fire Station,Bangalore Fire Station Koramangala,08025537200,"80 Feet Road, Koramangala, Bangalore 560034",12.935600,77.624200,NO,Original upload (unverified)
+India,Karnataka,Bangalore,Fire Station,Bangalore Fire Station Whitefield,08028452200,"Whitefield Road, Bangalore 560066",12.969700,77.748600,NO,Original upload (unverified)
+India,Karnataka,Bangalore,Fire Station,Bangalore Fire Station Electronic City,08028520200,"Electronic City Phase 1, Bangalore 560100",12.845300,77.666200,NO,Original upload (unverified)
+India,Karnataka,Bangalore,Rescue Service,NDRF 10th Battalion Bangalore,08022220000,"Yelahanka, Bangalore 560064",13.100200,77.596300,NO,Original upload (unverified)
+India,Karnataka,Bangalore,Rescue Service,KSNDMC State Emergency Response,08022245600,"Seshadri Road, Bangalore 560001",12.976200,77.573400,NO,Original upload (unverified)
+India,Karnataka,Bangalore,Rescue Service,Bangalore City Disaster Management,08022660000,"BBMP HQ, Hudson Circle, Bangalore 560002",12.977500,77.585200,NO,Original upload (unverified)
+India,Karnataka,Bangalore,Rescue Service,Indian Red Cross Bangalore,08022860000,"1 Raj Bhavan Road, Bangalore 560001",12.992400,77.585700,NO,Original upload (unverified)
+India,Karnataka,Bangalore,Tow Service,Bangalore 24/7 Towing Service,09845001100,"Outer Ring Road, Marathahalli, Bangalore 560037",12.956200,77.699700,NO,Original upload (unverified)
+India,Karnataka,Bangalore,Tow Service,NHAI Toll Towing Bangalore,08028001200,"NH 44 Bommasandra, Bangalore 560099",12.824100,77.675300,NO,Original upload (unverified)
+India,Karnataka,Bangalore,Tow Service,Whitefield Vehicle Recovery,09900223344,"Whitefield Main Road, Bangalore 560066",12.967500,77.748200,NO,Original upload (unverified)
+India,Karnataka,Bangalore,Tow Service,Kanakapura Road Breakdown Service,09739334455,"Kanakapura Road, Bangalore 560062",12.865400,77.559800,NO,Original upload (unverified)
+India,Karnataka,Bangalore,Puncture Shop,MG Road Tyre Works,09845556677,"MG Road, Bangalore 560001",12.975200,77.607800,NO,Original upload (unverified)
+India,Karnataka,Bangalore,Puncture Shop,Koramangala Quick Tyre,09880667788,"5th Block Koramangala, Bangalore 560034",12.935800,77.623600,NO,Original upload (unverified)
+India,Karnataka,Bangalore,Puncture Shop,Whitefield Puncture Centre,09740778899,"Varthur Road, Whitefield, Bangalore 560066",12.970100,77.745800,NO,Original upload (unverified)
+India,Karnataka,Bangalore,Puncture Shop,Electronic City Tyre Works,09741889900,"Phase 2 Electronic City, Bangalore 560100",12.839600,77.663400,NO,Original upload (unverified)
+India,Karnataka,Bangalore,Vehicle Showroom,Mandovi Motors Volkswagen Bangalore,08041454545,"Queens Road, Bangalore 560001",12.983500,77.603200,NO,Original upload (unverified)
+India,Karnataka,Bangalore,Vehicle Showroom,Navnit Hyundai Residency Road,08025575757,"14 Residency Road, Bangalore 560025",12.972600,77.615700,NO,Original upload (unverified)
+India,Karnataka,Bangalore,Vehicle Showroom,Cauvery Toyota Ballari Road,08023551234,"Ballari Road, Sadashivanagar, Bangalore 560080",13.007400,77.581200,NO,Original upload (unverified)
+India,Karnataka,Bangalore,Vehicle Showroom,Tata Motors Arena Whitefield,08028451234,"EPIP Zone, Whitefield, Bangalore 560066",12.969200,77.749500,NO,Original upload (unverified)
+India,Karnataka,Bangalore,Vehicle Showroom,Mahindra First Choice Koramangala,08025531234,"7th Block Koramangala, Bangalore 560034",12.933200,77.626800,NO,Original upload (unverified)
+Sri Lanka,Western,Colombo,Hospital,National Hospital of Sri Lanka,0112691111,"Regent Street, Colombo 10, Sri Lanka",6.921600,79.862100,NO,Original upload (unverified)
+Sri Lanka,Western,Colombo,Hospital,Asiri Hospital Colombo,0115577111,"181 Kirula Road, Colombo 05, Sri Lanka",6.882400,79.869800,NO,Original upload (unverified)
+Sri Lanka,Western,Colombo,Hospital,Nawaloka Hospital,0114541111,"23 Sri Sugathadasa Mawatha, Colombo 02, Sri Lanka",6.916100,79.851400,NO,Original upload (unverified)
+Sri Lanka,Western,Colombo,Hospital,Lanka Hospitals Corporation,0115430000,"578 Elvitigala Mawatha, Colombo 05, Sri Lanka",6.889700,79.872300,NO,Original upload (unverified)
+Sri Lanka,Western,Colombo,Ambulance,Suwa Seriya Ambulance Colombo 1990,1990,"Kirula Road, Colombo 05, Sri Lanka",6.882400,79.870100,NO,Original upload (unverified)
+Sri Lanka,Western,Colombo,Ambulance,National Hospital Ambulance Unit,0112697777,"Regent Street, Colombo 10, Sri Lanka",6.921600,79.862100,NO,Original upload (unverified)
+Sri Lanka,Western,Colombo,Ambulance,Asiri Ambulance Service Colombo,0115577999,"181 Kirula Road, Colombo 05, Sri Lanka",6.882400,79.869800,NO,Original upload (unverified)
+Sri Lanka,Western,Colombo,Ambulance,Red Cross Ambulance Colombo,0112695412,"106 Dharmapala Mawatha, Colombo 03, Sri Lanka",6.909200,79.855700,NO,Original upload (unverified)
+Sri Lanka,Western,Colombo,Police,Colombo Central Police Station,0112329611,"Central Police, Front Street, Colombo 01, Sri Lanka",6.934200,79.848500,NO,Original upload (unverified)
+Sri Lanka,Western,Colombo,Police,Colombo Fort Police Station,0112326941,"Chatham Street, Colombo Fort, Colombo 01, Sri Lanka",6.935700,79.843200,NO,Original upload (unverified)
+Sri Lanka,Western,Colombo,Police,Wellawatte Police Station,0112585255,"Marine Drive, Wellawatte, Colombo 06, Sri Lanka",6.862800,79.862700,NO,Original upload (unverified)
+Sri Lanka,Western,Colombo,Police,Bambalapitiya Police Station,0112559822,"Galle Road, Bambalapitiya, Colombo 04, Sri Lanka",6.881200,79.857400,NO,Original upload (unverified)
+Sri Lanka,Western,Colombo,Fire Station,Colombo Municipal Fire Brigade HQ,0112422222,"Torrington Avenue, Colombo 07, Sri Lanka",6.900600,79.864400,NO,Original upload (unverified)
+Sri Lanka,Western,Colombo,Fire Station,Dehiwala Fire Station,0112712222,"Galle Road, Dehiwala, Colombo, Sri Lanka",6.847300,79.868900,NO,Original upload (unverified)
+Sri Lanka,Western,Colombo,Fire Station,Wellawatte Fire Station,0112588222,"Marine Drive, Wellawatte, Colombo 06, Sri Lanka",6.861700,79.862100,NO,Original upload (unverified)
+Sri Lanka,Western,Colombo,Fire Station,Pettah Fire Station,0112326222,"Manning Market, Pettah, Colombo 11, Sri Lanka",6.940200,79.851100,NO,Original upload (unverified)
+Sri Lanka,Western,Colombo,Rescue Service,Sri Lanka Disaster Management Centre,0112136222,"BMICH Premises, Bauddaloka Mawatha, Colombo 07, Sri Lanka",6.904400,79.861200,NO,Original upload (unverified)
+Sri Lanka,Western,Colombo,Rescue Service,Sri Lanka Navy Search & Rescue,0112422000,"Colombo Naval Base, Colombo 01, Sri Lanka",6.956700,79.832100,NO,Original upload (unverified)
+Sri Lanka,Western,Colombo,Rescue Service,SLAF Rescue Coordination Centre,0112333361,"SLAF Ratmalana, Colombo, Sri Lanka",6.822700,79.887800,NO,Original upload (unverified)
+Sri Lanka,Western,Colombo,Rescue Service,Civil Defence Force Colombo,0112577577,"Colombo 07, Sri Lanka",6.901200,79.863400,NO,Original upload (unverified)
+Sri Lanka,Western,Colombo,Tow Service,Colombo 24Hr Towing Service,0777100200,"Baseline Road, Colombo 09, Sri Lanka",6.912300,79.870400,NO,Original upload (unverified)
+Sri Lanka,Western,Colombo,Tow Service,Sri Lanka AAA Towing,0777200300,"Galle Road, Colombo 03, Sri Lanka",6.907800,79.857400,NO,Original upload (unverified)
+Sri Lanka,Western,Colombo,Tow Service,Lakehouse Vehicle Recovery,0777300400,"Dam Street, Colombo 12, Sri Lanka",6.941200,79.848700,NO,Original upload (unverified)
+Sri Lanka,Western,Colombo,Tow Service,Metro Breakdown Services Colombo,0777400500,"Marine Drive, Colombo 15, Sri Lanka",6.973200,79.865100,NO,Original upload (unverified)
+Sri Lanka,Western,Colombo,Puncture Shop,Lanka Tyre Works Galle Road,0777550660,"Galle Road, Colombo 03, Sri Lanka",6.905600,79.855200,NO,Original upload (unverified)
+Sri Lanka,Western,Colombo,Puncture Shop,City Puncture Repairs Baseline,0777660770,"Baseline Road, Colombo 09, Sri Lanka",6.912700,79.869700,NO,Original upload (unverified)
+Sri Lanka,Western,Colombo,Puncture Shop,Wellawatte Tyre Centre,0777770880,"Marine Drive, Wellawatte, Colombo 06, Sri Lanka",6.863400,79.861900,NO,Original upload (unverified)
+Sri Lanka,Western,Colombo,Puncture Shop,Fort Tyre Repairs,0777880990,"Chatham Street, Colombo 01, Sri Lanka",6.936100,79.844300,NO,Original upload (unverified)
+Sri Lanka,Western,Colombo,Vehicle Showroom,DIMO Toyota Showroom Colombo,0112313131,"65 Sir Chittampalam A Gardiner Mawatha, Colombo 02",6.920800,79.846700,NO,Original upload (unverified)
+Sri Lanka,Western,Colombo,Vehicle Showroom,Stafford Motors Honda Colombo,0112302020,"711 Galle Road, Colombo 03, Sri Lanka",6.906400,79.856100,NO,Original upload (unverified)
+Sri Lanka,Western,Colombo,Vehicle Showroom,Upali Motors Hyundai Colombo,0112694040,"60 D R Wijewardena Mawatha, Colombo 10, Sri Lanka",6.926300,79.861800,NO,Original upload (unverified)
+Sri Lanka,Western,Colombo,Vehicle Showroom,Diesel & Motor Engineering Suzuki,0112434343,"65 C A Gardner Mawatha, Colombo 02, Sri Lanka",6.919700,79.846100,NO,Original upload (unverified)
+Sri Lanka,Central,Kandy,Hospital,Teaching Hospital Kandy,0812234567,"Anniewatte Road, Kandy 20000, Sri Lanka",7.295400,80.635800,NO,Original upload (unverified)
+Sri Lanka,Central,Kandy,Hospital,Asiri Hospital Kandy,0812224400,"10 Sangaraja Mawatha, Kandy 20000, Sri Lanka",7.291300,80.636700,NO,Original upload (unverified)
+Sri Lanka,Central,Kandy,Hospital,Nalanda Hospital Kandy,0812235500,"Dharmaraja Road, Kandy 20000, Sri Lanka",7.293800,80.639200,NO,Original upload (unverified)
+Sri Lanka,Central,Kandy,Hospital,Hemas Hospital Kandy,0812220000,"Peradeniya Road, Kandy 20000, Sri Lanka",7.299200,80.624300,NO,Original upload (unverified)
+Sri Lanka,Central,Kandy,Ambulance,Suwa Seriya Ambulance Kandy,1990,"Anniewatte Road, Kandy 20000, Sri Lanka",7.295400,80.635800,NO,Original upload (unverified)
+Sri Lanka,Central,Kandy,Ambulance,Teaching Hospital Ambulance Kandy,0812234590,"Anniewatte Road, Kandy 20000, Sri Lanka",7.295400,80.635800,NO,Original upload (unverified)
+Sri Lanka,Central,Kandy,Ambulance,Kandy Red Cross Ambulance,0812222020,"Dalada Veediya, Kandy 20000, Sri Lanka",7.293700,80.641200,NO,Original upload (unverified)
+Sri Lanka,Central,Kandy,Ambulance,Asiri Ambulance Kandy,0812224410,"10 Sangaraja Mawatha, Kandy 20000, Sri Lanka",7.291300,80.636700,NO,Original upload (unverified)
+Sri Lanka,Central,Kandy,Police,Kandy Police Station,0812222222,"Court Square, Kandy 20000, Sri Lanka",7.294200,80.640800,NO,Original upload (unverified)
+Sri Lanka,Central,Kandy,Police,Peradeniya Police Station,0812388222,"Peradeniya Road, Kandy 20000, Sri Lanka",7.268800,80.601200,NO,Original upload (unverified)
+Sri Lanka,Central,Kandy,Police,Katugastota Police Station,0812500222,"Katugastota Road, Kandy 20000, Sri Lanka",7.322700,80.631800,NO,Original upload (unverified)
+Sri Lanka,Central,Kandy,Police,Ampitiya Police Station,0812233222,"Ampitiya Road, Kandy 20000, Sri Lanka",7.279300,80.655400,NO,Original upload (unverified)
+Sri Lanka,Central,Kandy,Fire Station,Kandy Municipal Fire Brigade,0812222333,"Kandy Municipal Council, Kandy 20000, Sri Lanka",7.292800,80.640400,NO,Original upload (unverified)
+Sri Lanka,Central,Kandy,Fire Station,Peradeniya Fire Station,0812388333,"Peradeniya Road, Peradeniya, Sri Lanka",7.266200,80.598700,NO,Original upload (unverified)
+Sri Lanka,Central,Kandy,Fire Station,Katugastota Fire Station,0812500333,"Main Street, Katugastota, Kandy, Sri Lanka",7.321600,80.630100,NO,Original upload (unverified)
+Sri Lanka,Central,Kandy,Fire Station,Gampola Fire Station,0812352333,"Gampola Road, Kandy, Sri Lanka",7.164900,80.571200,NO,Original upload (unverified)
+Sri Lanka,Central,Kandy,Rescue Service,Central Province Disaster Management,0812232000,"Kandy 20000, Sri Lanka",7.294200,80.641200,NO,Original upload (unverified)
+Sri Lanka,Central,Kandy,Rescue Service,Civil Defence Kandy,0812234000,"Anniewatte, Kandy 20000, Sri Lanka",7.295800,80.636200,NO,Original upload (unverified)
+Sri Lanka,Central,Kandy,Rescue Service,Kandy SAR Mountain Rescue,0777123456,"Hanthana Road, Kandy 20000, Sri Lanka",7.268900,80.620100,NO,Original upload (unverified)
+Sri Lanka,Central,Kandy,Rescue Service,Sri Lanka Red Cross Kandy,0812225000,"Dalada Veediya, Kandy 20000, Sri Lanka",7.293200,80.641700,NO,Original upload (unverified)
+Sri Lanka,Central,Kandy,Tow Service,Kandy 24Hr Towing,0776100200,"Colombo Road, Kandy 20000, Sri Lanka",7.292100,80.623800,NO,Original upload (unverified)
+Sri Lanka,Central,Kandy,Tow Service,Hill Country Vehicle Recovery,0776200300,"Peradeniya Road, Kandy 20000, Sri Lanka",7.277400,80.611200,NO,Original upload (unverified)
+Sri Lanka,Central,Kandy,Tow Service,Kandy Road Rescue Service,0776300400,"Katugastota Road, Kandy 20000, Sri Lanka",7.306200,80.632400,NO,Original upload (unverified)
+Sri Lanka,Central,Kandy,Tow Service,Central Breakdown Services,0776400500,"Gampola Road, Kandy 20000, Sri Lanka",7.249300,80.600800,NO,Original upload (unverified)
+Sri Lanka,Central,Kandy,Puncture Shop,Kandy Tyre Works Colombo Road,0776550660,"Colombo Road, Kandy 20000, Sri Lanka",7.291700,80.625100,NO,Original upload (unverified)
+Sri Lanka,Central,Kandy,Puncture Shop,Peradeniya Puncture Service,0776660770,"Peradeniya Road, Kandy, Sri Lanka",7.270100,80.603400,NO,Original upload (unverified)
+Sri Lanka,Central,Kandy,Puncture Shop,Katugastota Tyre Repairs,0776770880,"Katugastota Road, Kandy, Sri Lanka",7.320500,80.629700,NO,Original upload (unverified)
+Sri Lanka,Central,Kandy,Puncture Shop,City Tyre Centre Kandy,0776880990,"Dalada Veediya, Kandy 20000, Sri Lanka",7.293500,80.640100,NO,Original upload (unverified)
+Sri Lanka,Central,Kandy,Vehicle Showroom,Associated Motorways Toyota Kandy,0812201010,"Peradeniya Road, Kandy 20000, Sri Lanka",7.285600,80.618900,NO,Original upload (unverified)
+Sri Lanka,Central,Kandy,Vehicle Showroom,Kandy Hyundai Showroom,0812202020,"Colombo Road, Kandy 20000, Sri Lanka",7.289300,80.621700,NO,Original upload (unverified)
+Sri Lanka,Central,Kandy,Vehicle Showroom,Kandy Honda City,0812203030,"Katugastota Road, Kandy 20000, Sri Lanka",7.305800,80.631100,NO,Original upload (unverified)
+Sri Lanka,Central,Kandy,Vehicle Showroom,Prestige Maruti Suzuki Kandy,0812204040,"Gampola Road, Kandy 20000, Sri Lanka",7.258100,80.599200,NO,Original upload (unverified)
+Bangladesh,Dhaka Division,Dhaka,Hospital,Dhaka Medical College Hospital,02222112345,"Bakshibazar Road, Dhaka 1000, Bangladesh",23.728400,90.394700,NO,Original upload (unverified)
+Bangladesh,Dhaka Division,Dhaka,Hospital,Square Hospital Dhaka,02258152000,"18/F Bir Uttam Qazi Nuruzzaman Sarak, Dhaka 1205",23.751200,90.385700,NO,Original upload (unverified)
+Bangladesh,Dhaka Division,Dhaka,Hospital,United Hospital Dhaka,02228836000,"Plot 15 Road 71 Gulshan, Dhaka 1212, Bangladesh",23.791600,90.413800,NO,Original upload (unverified)
+Bangladesh,Dhaka Division,Dhaka,Hospital,Apollo Hospitals Dhaka,02229610900,"Plot 81 Block E Bashundhara, Dhaka 1229",23.813800,90.427400,NO,Original upload (unverified)
+Bangladesh,Dhaka Division,Dhaka,Hospital,Ibn Sina Hospital Dhanmondi,02258614071,"House 48 Road 9/A Dhanmondi, Dhaka 1209",23.747600,90.373200,NO,Original upload (unverified)
+Bangladesh,Dhaka Division,Dhaka,Ambulance,National Emergency Ambulance Dhaka,999,"Segunbagicha, Dhaka 1000, Bangladesh",23.733200,90.416400,NO,Original upload (unverified)
+Bangladesh,Dhaka Division,Dhaka,Ambulance,DGHS Ambulance Service Dhaka,16555,"DGHS HQ Mohakhali, Dhaka 1212, Bangladesh",23.779800,90.405200,NO,Original upload (unverified)
+Bangladesh,Dhaka Division,Dhaka,Ambulance,Square Hospital Ambulance,02258152100,"18/F Bir Uttam Road, Dhaka 1205, Bangladesh",23.751200,90.385700,NO,Original upload (unverified)
+Bangladesh,Dhaka Division,Dhaka,Ambulance,Apollo Ambulance Dhaka,02229610911,"Bashundhara, Dhaka 1229, Bangladesh",23.813800,90.427400,NO,Original upload (unverified)
+Bangladesh,Dhaka Division,Dhaka,Police,Dhanmondi Police Station,02258602323,"Road 27 Dhanmondi, Dhaka 1209, Bangladesh",23.747400,90.374600,NO,Original upload (unverified)
+Bangladesh,Dhaka Division,Dhaka,Police,Gulshan Police Station,02228837070,"Road 50 Gulshan 2, Dhaka 1212, Bangladesh",23.792800,90.415200,NO,Original upload (unverified)
+Bangladesh,Dhaka Division,Dhaka,Police,Motijheel Police Station,02223411234,"Motijheel Commercial Area, Dhaka 1000",23.733600,90.420800,NO,Original upload (unverified)
+Bangladesh,Dhaka Division,Dhaka,Police,Uttara Police Station,02229191234,"Sector 4 Uttara, Dhaka 1230, Bangladesh",23.874200,90.397800,NO,Original upload (unverified)
+Bangladesh,Dhaka Division,Dhaka,Police,Mirpur Police Station,02228012345,"Section 2 Mirpur, Dhaka 1216, Bangladesh",23.822600,90.357400,NO,Original upload (unverified)
+Bangladesh,Dhaka Division,Dhaka,Fire Station,Dhaka Fire Service HQ Siddhirganj,02228111000,"Siddhirganj, Narayanganj, Dhaka, Bangladesh",23.629800,90.507700,NO,Original upload (unverified)
+Bangladesh,Dhaka Division,Dhaka,Fire Station,Dhaka Fire Station Motijheel,02223412000,"Motijheel, Dhaka 1000, Bangladesh",23.734500,90.421700,NO,Original upload (unverified)
+Bangladesh,Dhaka Division,Dhaka,Fire Station,Dhaka Fire Station Mirpur,02228012000,"Mirpur 1, Dhaka 1216, Bangladesh",23.822100,90.358200,NO,Original upload (unverified)
+Bangladesh,Dhaka Division,Dhaka,Fire Station,Dhaka Fire Station Uttara,02229192000,"Uttara Sector 6, Dhaka 1230, Bangladesh",23.879400,90.399200,NO,Original upload (unverified)
+Bangladesh,Dhaka Division,Dhaka,Rescue Service,Bangladesh Fire Service & Civil Defence,02228111100,"Dhaka, Bangladesh",23.734500,90.421700,NO,Original upload (unverified)
+Bangladesh,Dhaka Division,Dhaka,Rescue Service,Rapid Action Battalion Dhaka,02228919191,"RAB HQ, Kurmitola, Dhaka 1206",23.833700,90.399400,NO,Original upload (unverified)
+Bangladesh,Dhaka Division,Dhaka,Rescue Service,Dhaka City Disaster Management,02222334400,"City Corporation HQ, Dhaka 1000",23.728900,90.409300,NO,Original upload (unverified)
+Bangladesh,Dhaka Division,Dhaka,Rescue Service,Bangladesh Red Crescent Dhaka,02228115000,"684/B Bara Moghbazar, Dhaka 1217",23.753200,90.408700,NO,Original upload (unverified)
+Bangladesh,Dhaka Division,Dhaka,Tow Service,Dhaka 24Hr Breakdown Towing,01711100200,"Pragati Sarani, Dhaka 1212, Bangladesh",23.780200,90.424500,NO,Original upload (unverified)
+Bangladesh,Dhaka Division,Dhaka,Tow Service,Gulshan Vehicle Recovery,01711200300,"Road 11 Gulshan, Dhaka 1212, Bangladesh",23.790400,90.412600,NO,Original upload (unverified)
+Bangladesh,Dhaka Division,Dhaka,Tow Service,Mirpur Road Towing Service,01711300400,"Mirpur Road, Dhaka 1216, Bangladesh",23.811700,90.363400,NO,Original upload (unverified)
+Bangladesh,Dhaka Division,Dhaka,Tow Service,Uttara Highway Recovery,01711400500,"Uttara Sector 7, Dhaka 1230, Bangladesh",23.881400,90.400200,NO,Original upload (unverified)
+Bangladesh,Dhaka Division,Dhaka,Puncture Shop,Dhanmondi Tyre Centre,01811550660,"Satmasjid Road, Dhanmondi, Dhaka 1209",23.745300,90.371200,NO,Original upload (unverified)
+Bangladesh,Dhaka Division,Dhaka,Puncture Shop,Gulshan Puncture Works,01811660770,"Road 23 Gulshan, Dhaka 1212, Bangladesh",23.788700,90.414100,NO,Original upload (unverified)
+Bangladesh,Dhaka Division,Dhaka,Puncture Shop,Mirpur Tyre Repairs,01811770880,"Mirpur 10 Circle, Dhaka 1216, Bangladesh",23.820400,90.361200,NO,Original upload (unverified)
+Bangladesh,Dhaka Division,Dhaka,Puncture Shop,Uttara Tyre Works,01811880990,"Uttara Sector 3, Dhaka 1230, Bangladesh",23.870100,90.395600,NO,Original upload (unverified)
+Bangladesh,Dhaka Division,Dhaka,Vehicle Showroom,Navana Toyota Dhaka,02229341000,"24 Kawran Bazar, Dhaka 1215, Bangladesh",23.751800,90.393600,NO,Original upload (unverified)
+Bangladesh,Dhaka Division,Dhaka,Vehicle Showroom,Rangs Hyundai Dhaka,02229352000,"57 Dilkusha, Dhaka 1000, Bangladesh",23.737200,90.416900,NO,Original upload (unverified)
+Bangladesh,Dhaka Division,Dhaka,Vehicle Showroom,Honda Bangladesh Gulshan,02228363000,"Road 34 Gulshan 1, Dhaka 1212, Bangladesh",23.782500,90.408400,NO,Original upload (unverified)
+Bangladesh,Dhaka Division,Dhaka,Vehicle Showroom,Nitol Tata Motors Dhaka,02229374000,"Nitol Centre Banani, Dhaka 1213, Bangladesh",23.793700,90.404800,NO,Original upload (unverified)
+Bangladesh,Chittagong Division,Chittagong,Hospital,Chittagong Medical College Hospital,03122312345,"K B Fazlul Kader Road, Chittagong 4203",22.360200,91.818700,NO,Original upload (unverified)
+Bangladesh,Chittagong Division,Chittagong,Hospital,Chevron Clinical Laboratory Chittagong,03122313131,"Nasirabad R/A, Chittagong 4000, Bangladesh",22.367800,91.803400,NO,Original upload (unverified)
+Bangladesh,Chittagong Division,Chittagong,Hospital,Park View Hospital Chittagong,03122314444,"Khulshi, Chittagong 4225, Bangladesh",22.374500,91.802100,NO,Original upload (unverified)
+Bangladesh,Chittagong Division,Chittagong,Hospital,Chittagong General Hospital,03122315555,"Pahartali, Chittagong 4202, Bangladesh",22.374900,91.793200,NO,Original upload (unverified)
+Bangladesh,Chittagong Division,Chittagong,Ambulance,National Ambulance Chittagong,999,"Agrabad, Chittagong 4100, Bangladesh",22.333800,91.821400,NO,Original upload (unverified)
+Bangladesh,Chittagong Division,Chittagong,Ambulance,CMCH Ambulance Service,03122312360,"K B Fazlul Kader Road, Chittagong 4203",22.360200,91.818700,NO,Original upload (unverified)
+Bangladesh,Chittagong Division,Chittagong,Ambulance,Chevron Ambulance Chittagong,03122313140,"Nasirabad, Chittagong 4000, Bangladesh",22.367800,91.803400,NO,Original upload (unverified)
+Bangladesh,Chittagong Division,Chittagong,Ambulance,Port City Ambulance Service,01811991234,"GEC Crossing, Chittagong 4100, Bangladesh",22.363400,91.826700,NO,Original upload (unverified)
+Bangladesh,Chittagong Division,Chittagong,Police,Kotwali Police Station,03122326100,"Anderkilla, Chittagong 4000, Bangladesh",22.337200,91.836700,NO,Original upload (unverified)
+Bangladesh,Chittagong Division,Chittagong,Police,Panchlaish Police Station,03122327100,"Panchlaish, Chittagong 4213, Bangladesh",22.358600,91.814300,NO,Original upload (unverified)
+Bangladesh,Chittagong Division,Chittagong,Police,Khulshi Police Station,03122328100,"Khulshi, Chittagong 4225, Bangladesh",22.374800,91.802800,NO,Original upload (unverified)
+Bangladesh,Chittagong Division,Chittagong,Police,Pahartali Police Station,03122329100,"Pahartali, Chittagong 4202, Bangladesh",22.375300,91.793800,NO,Original upload (unverified)
+Bangladesh,Chittagong Division,Chittagong,Fire Station,Chittagong Fire & Civil Defence,03122326200,"Dewanhat, Chittagong 4000, Bangladesh",22.345800,91.831200,NO,Original upload (unverified)
+Bangladesh,Chittagong Division,Chittagong,Fire Station,Agrabad Fire Station,03122327200,"Agrabad Commercial Area, Chittagong 4100",22.332100,91.820800,NO,Original upload (unverified)
+Bangladesh,Chittagong Division,Chittagong,Fire Station,Nasirabad Fire Station,03122328200,"Nasirabad, Chittagong 4000, Bangladesh",22.368200,91.804600,NO,Original upload (unverified)
+Bangladesh,Chittagong Division,Chittagong,Fire Station,Pahartali Fire Station,03122329200,"Pahartali, Chittagong 4202, Bangladesh",22.376100,91.795300,NO,Original upload (unverified)
+Bangladesh,Chittagong Division,Chittagong,Rescue Service,Bangladesh Fire Service Chittagong,03122326300,"Dewanhat, Chittagong 4000, Bangladesh",22.345800,91.831200,NO,Original upload (unverified)
+Bangladesh,Chittagong Division,Chittagong,Rescue Service,Coast Guard Station Chittagong,03122327300,"Patenga, Chittagong 4204, Bangladesh",22.234700,91.783900,NO,Original upload (unverified)
+Bangladesh,Chittagong Division,Chittagong,Rescue Service,RAB Chittagong,03122328300,"Khulshi, Chittagong 4225, Bangladesh",22.374800,91.802800,NO,Original upload (unverified)
+Bangladesh,Chittagong Division,Chittagong,Rescue Service,Red Crescent Chittagong,03122329300,"Chittagong 4000, Bangladesh",22.356700,91.817400,NO,Original upload (unverified)
+Bangladesh,Chittagong Division,Chittagong,Tow Service,Chittagong Port Towing Service,01811100200,"Port Connecting Road, Chittagong 4100",22.330200,91.825600,NO,Original upload (unverified)
+Bangladesh,Chittagong Division,Chittagong,Tow Service,Agrabad Vehicle Recovery,01811200300,"Agrabad, Chittagong 4100, Bangladesh",22.332600,91.821200,NO,Original upload (unverified)
+Bangladesh,Chittagong Division,Chittagong,Tow Service,Nasirabad Breakdown Service,01811300400,"Nasirabad R/A, Chittagong 4000, Bangladesh",22.367400,91.803200,NO,Original upload (unverified)
+Bangladesh,Chittagong Division,Chittagong,Tow Service,Pahartali Road Recovery,01811400500,"Pahartali, Chittagong 4202, Bangladesh",22.375800,91.794100,NO,Original upload (unverified)
+Bangladesh,Chittagong Division,Chittagong,Puncture Shop,GEC Tyre Works Chittagong,01811550660,"GEC More, Chittagong 4100, Bangladesh",22.363900,91.827400,NO,Original upload (unverified)
+Bangladesh,Chittagong Division,Chittagong,Puncture Shop,Agrabad Puncture Service,01811660770,"Agrabad, Chittagong 4100, Bangladesh",22.333100,91.820400,NO,Original upload (unverified)
+Bangladesh,Chittagong Division,Chittagong,Puncture Shop,Nasirabad Tyre Repairs,01811770880,"Nasirabad, Chittagong 4000, Bangladesh",22.368500,91.802800,NO,Original upload (unverified)
+Bangladesh,Chittagong Division,Chittagong,Puncture Shop,Pahartali Tyre Centre,01811880990,"Pahartali, Chittagong 4202, Bangladesh",22.376400,91.793600,NO,Original upload (unverified)
+Bangladesh,Chittagong Division,Chittagong,Vehicle Showroom,Honda Chittagong Authorized Dealer,03122341000,"Agrabad, Chittagong 4100, Bangladesh",22.334200,91.821600,NO,Original upload (unverified)
+Bangladesh,Chittagong Division,Chittagong,Vehicle Showroom,Mitsubishi Chittagong Showroom,03122342000,"CDA Avenue, Chittagong 4100, Bangladesh",22.361700,91.826200,NO,Original upload (unverified)
+Bangladesh,Chittagong Division,Chittagong,Vehicle Showroom,Chittagong Toyota Centre,03122343000,"Nasirabad, Chittagong 4000, Bangladesh",22.367100,91.803700,NO,Original upload (unverified)
+Bangladesh,Chittagong Division,Chittagong,Vehicle Showroom,Walton Showroom Chittagong,03122344000,"Panchlaish, Chittagong 4213, Bangladesh",22.358100,91.814900,NO,Original upload (unverified)
+Nepal,Bagmati Province,Kathmandu,Hospital,Tribhuvan University Teaching Hospital,014212502,"Maharajgunj, Kathmandu 44600, Nepal",27.736200,85.330100,NO,Original upload (unverified)
+Nepal,Bagmati Province,Kathmandu,Hospital,Bir Hospital Kathmandu,014221119,"Mahaboudha, Kathmandu 44600, Nepal",27.702400,85.315800,NO,Original upload (unverified)
+Nepal,Bagmati Province,Kathmandu,Hospital,Grande International Hospital,015159266,"Dhapasi Height, Kathmandu 44600, Nepal",27.753400,85.319400,NO,Original upload (unverified)
+Nepal,Bagmati Province,Kathmandu,Hospital,Norvic International Hospital,015970032,"Thapathali, Kathmandu 44600, Nepal",27.695600,85.318200,NO,Original upload (unverified)
+Nepal,Bagmati Province,Kathmandu,Hospital,Patan Hospital,015522266,"Lagankhel, Lalitpur, Kathmandu, Nepal",27.668800,85.318400,NO,Original upload (unverified)
+Nepal,Bagmati Province,Kathmandu,Ambulance,Nepal Ambulance Service 102,102,"Tripureswor, Kathmandu 44600, Nepal",27.697800,85.316500,NO,Original upload (unverified)
+Nepal,Bagmati Province,Kathmandu,Ambulance,TUTH Ambulance Kathmandu,014212600,"Maharajgunj, Kathmandu 44600, Nepal",27.736200,85.330100,NO,Original upload (unverified)
+Nepal,Bagmati Province,Kathmandu,Ambulance,Nepal Red Cross Ambulance,014270650,"Red Cross Marg, Kathmandu 44600, Nepal",27.703800,85.316200,NO,Original upload (unverified)
+Nepal,Bagmati Province,Kathmandu,Ambulance,Grande Hospital Ambulance,015159200,"Dhapasi, Kathmandu 44600, Nepal",27.753400,85.319400,NO,Original upload (unverified)
+Nepal,Bagmati Province,Kathmandu,Police,Metropolitan Police Headquarters,014411549,"Naxal, Kathmandu 44600, Nepal",27.718400,85.326700,NO,Original upload (unverified)
+Nepal,Bagmati Province,Kathmandu,Police,New Baneshwor Police Station,014462100,"New Baneshwor, Kathmandu 44600, Nepal",27.694200,85.337800,NO,Original upload (unverified)
+Nepal,Bagmati Province,Kathmandu,Police,Thamel Police Station,014410030,"Thamel, Kathmandu 44600, Nepal",27.716600,85.311300,NO,Original upload (unverified)
+Nepal,Bagmati Province,Kathmandu,Police,Patan Police Station,015521100,"Patan Dhoka, Lalitpur, Nepal",27.672400,85.322700,NO,Original upload (unverified)
+Nepal,Bagmati Province,Kathmandu,Police,Chabahil Police Station,014480100,"Chabahil, Kathmandu 44600, Nepal",27.721800,85.345600,NO,Original upload (unverified)
+Nepal,Bagmati Province,Kathmandu,Fire Station,Kathmandu Metropolitan Fire Brigade,014211177,"Babarmahal, Kathmandu 44600, Nepal",27.701200,85.317800,NO,Original upload (unverified)
+Nepal,Bagmati Province,Kathmandu,Fire Station,Lalitpur Sub-Metropolitan Fire Brigade,015521177,"Patan Dhoka, Lalitpur, Nepal",27.668400,85.322800,NO,Original upload (unverified)
+Nepal,Bagmati Province,Kathmandu,Fire Station,Kirtipur Fire Station,014330177,"Kirtipur, Kathmandu, Nepal",27.676200,85.278700,NO,Original upload (unverified)
+Nepal,Bagmati Province,Kathmandu,Fire Station,Budhanilkantha Fire Station,014370177,"Budhanilkantha, Kathmandu, Nepal",27.777600,85.361200,NO,Original upload (unverified)
+Nepal,Bagmati Province,Kathmandu,Rescue Service,National Disaster Risk Reduction Nepal,014517077,"Singha Durbar, Kathmandu, Nepal",27.695800,85.318700,NO,Original upload (unverified)
+Nepal,Bagmati Province,Kathmandu,Rescue Service,Nepal Army Search & Rescue,014411111,"Tudikhel, Kathmandu 44600, Nepal",27.708600,85.319800,NO,Original upload (unverified)
+Nepal,Bagmati Province,Kathmandu,Rescue Service,Nepal Police Disaster Response,014411549,"Naxal, Kathmandu 44600, Nepal",27.718400,85.326700,NO,Original upload (unverified)
+Nepal,Bagmati Province,Kathmandu,Rescue Service,Nepal Red Cross Rescue Kathmandu,014270650,"Red Cross Marg, Kathmandu 44600, Nepal",27.703800,85.316200,NO,Original upload (unverified)
+Nepal,Bagmati Province,Kathmandu,Tow Service,Kathmandu 24Hr Towing,09801100200,"Ring Road, Kathmandu 44600, Nepal",27.714200,85.332100,NO,Original upload (unverified)
+Nepal,Bagmati Province,Kathmandu,Tow Service,Prithvi Highway Towing Kathmandu,09801200300,"Kalanki Chowk, Kathmandu, Nepal",27.694100,85.285700,NO,Original upload (unverified)
+Nepal,Bagmati Province,Kathmandu,Tow Service,Arniko Highway Recovery,09801300400,"Bhaktapur Road, Kathmandu, Nepal",27.700200,85.381200,NO,Original upload (unverified)
+Nepal,Bagmati Province,Kathmandu,Tow Service,Tribhuvan Highway Towing,09801400500,"Thankot, Kathmandu, Nepal",27.683200,85.246700,NO,Original upload (unverified)
+Nepal,Bagmati Province,Kathmandu,Puncture Shop,New Road Tyre Works Kathmandu,09841550660,"New Road, Kathmandu 44600, Nepal",27.705200,85.314100,NO,Original upload (unverified)
+Nepal,Bagmati Province,Kathmandu,Puncture Shop,Kalanki Puncture Service,09841660770,"Kalanki Chowk, Kathmandu, Nepal",27.694300,85.286100,NO,Original upload (unverified)
+Nepal,Bagmati Province,Kathmandu,Puncture Shop,Chabahil Tyre Repairs,09841770880,"Chabahil, Kathmandu 44600, Nepal",27.721600,85.345300,NO,Original upload (unverified)
+Nepal,Bagmati Province,Kathmandu,Puncture Shop,Baneshwor Tyre Centre,09841880990,"New Baneshwor, Kathmandu 44600, Nepal",27.694800,85.337200,NO,Original upload (unverified)
+Nepal,Bagmati Province,Kathmandu,Vehicle Showroom,Sipradi Trading Toyota Kathmandu,014482901,"Naxal, Kathmandu 44600, Nepal",27.717800,85.327600,NO,Original upload (unverified)
+Nepal,Bagmati Province,Kathmandu,Vehicle Showroom,Hyundai Saptakoshi Kathmandu,014780345,"Kamaladi, Kathmandu 44600, Nepal",27.708200,85.318300,NO,Original upload (unverified)
+Nepal,Bagmati Province,Kathmandu,Vehicle Showroom,Honda Nepal Showroom Kathmandu,014267890,"Tripureswor, Kathmandu 44600, Nepal",27.697600,85.314700,NO,Original upload (unverified)
+Nepal,Bagmati Province,Kathmandu,Vehicle Showroom,Mahindra Nepal Patan,015523456,"Lagankhel, Lalitpur, Nepal",27.668400,85.318200,NO,Original upload (unverified)
+Nepal,Gandaki Province,Pokhara,Hospital,Gandaki Medical College Teaching Hospital,061525555,"Pokhara 33700, Nepal",28.217400,83.978900,NO,Original upload (unverified)
+Nepal,Gandaki Province,Pokhara,Hospital,Western Regional Hospital Pokhara,061520066,"Ramghat, Pokhara 33700, Nepal",28.219700,83.975400,NO,Original upload (unverified)
+Nepal,Gandaki Province,Pokhara,Hospital,Manipal Teaching Hospital Pokhara,061526416,"Deep Heights, Pokhara 33700, Nepal",28.232100,83.993700,NO,Original upload (unverified)
+Nepal,Gandaki Province,Pokhara,Hospital,Fishtail Hospital Pokhara,061521021,"Chipledhunga, Pokhara 33700, Nepal",28.207800,83.990200,NO,Original upload (unverified)
+Nepal,Gandaki Province,Pokhara,Ambulance,Nepal Ambulance Pokhara,102,"Prithvi Narayan Campus Area, Pokhara 33700",28.216800,83.980200,NO,Original upload (unverified)
+Nepal,Gandaki Province,Pokhara,Ambulance,Western Regional Hospital Ambulance,061520066,"Ramghat, Pokhara 33700, Nepal",28.219700,83.975400,NO,Original upload (unverified)
+Nepal,Gandaki Province,Pokhara,Ambulance,Manipal Hospital Ambulance Pokhara,061526416,"Deep Heights, Pokhara 33700, Nepal",28.232100,83.993700,NO,Original upload (unverified)
+Nepal,Gandaki Province,Pokhara,Ambulance,Gandaki Red Cross Ambulance,061521000,"Lakeside, Pokhara 33700, Nepal",28.210400,83.961200,NO,Original upload (unverified)
+Nepal,Gandaki Province,Pokhara,Police,Pokhara Metropolitan Police,061521333,"Prithvi Narayan Campus, Pokhara 33700",28.219400,83.983600,NO,Original upload (unverified)
+Nepal,Gandaki Province,Pokhara,Police,Lakeside Police Station,061462333,"Lakeside Road, Pokhara 33700, Nepal",28.210200,83.960800,NO,Original upload (unverified)
+Nepal,Gandaki Province,Pokhara,Police,Chipledhunga Police Station,061521334,"Chipledhunga, Pokhara 33700, Nepal",28.207200,83.989700,NO,Original upload (unverified)
+Nepal,Gandaki Province,Pokhara,Police,Birauta Police Station,061672333,"Birauta, Pokhara 33700, Nepal",28.191600,83.966800,NO,Original upload (unverified)
+Nepal,Gandaki Province,Pokhara,Fire Station,Pokhara Metropolitan Fire Brigade,061521177,"Prithvi Narayan Campus, Pokhara 33700",28.219200,83.982700,NO,Original upload (unverified)
+Nepal,Gandaki Province,Pokhara,Fire Station,Lakeside Fire Post Pokhara,061462177,"Lakeside, Pokhara 33700, Nepal",28.210100,83.961300,NO,Original upload (unverified)
+Nepal,Gandaki Province,Pokhara,Fire Station,Chipledhunga Fire Station,061521178,"Chipledhunga, Pokhara 33700, Nepal",28.207600,83.990400,NO,Original upload (unverified)
+Nepal,Gandaki Province,Pokhara,Fire Station,Hemja Fire Station Pokhara,061672177,"Hemja, Pokhara 33700, Nepal",28.254800,84.012600,NO,Original upload (unverified)
+Nepal,Gandaki Province,Pokhara,Rescue Service,Gandaki Province Disaster Management,061521055,"Pokhara 33700, Nepal",28.218200,83.984100,NO,Original upload (unverified)
+Nepal,Gandaki Province,Pokhara,Rescue Service,Nepal Police Mountain Rescue Pokhara,061521333,"Prithvi Narayan Area, Pokhara 33700",28.219200,83.982700,NO,Original upload (unverified)
+Nepal,Gandaki Province,Pokhara,Rescue Service,Himalayan Rescue Association Pokhara,061521333,"Lakeside, Pokhara 33700, Nepal",28.210600,83.961700,NO,Original upload (unverified)
+Nepal,Gandaki Province,Pokhara,Rescue Service,Pokhara Tourism Police Search & Rescue,061462133,"Lakeside Area, Pokhara 33700, Nepal",28.210800,83.962100,NO,Original upload (unverified)
+Nepal,Gandaki Province,Pokhara,Tow Service,Pokhara 24Hr Towing Service,09856100200,"Prithvi Highway, Pokhara 33700, Nepal",28.221400,83.984600,NO,Original upload (unverified)
+Nepal,Gandaki Province,Pokhara,Tow Service,Lakeside Breakdown Service,09856200300,"Lakeside Road, Pokhara 33700, Nepal",28.209800,83.961900,NO,Original upload (unverified)
+Nepal,Gandaki Province,Pokhara,Tow Service,Prithvi Highway Recovery Pokhara,09856300400,"Naubise Road, Pokhara, Nepal",28.225600,83.990800,NO,Original upload (unverified)
+Nepal,Gandaki Province,Pokhara,Tow Service,Siddhartha Highway Towing,09856400500,"Siddhartha Highway, Pokhara, Nepal",28.200400,83.977100,NO,Original upload (unverified)
+Nepal,Gandaki Province,Pokhara,Puncture Shop,Lakeside Tyre Works Pokhara,09846550660,"Lakeside Road, Pokhara 33700, Nepal",28.210700,83.962400,NO,Original upload (unverified)
+Nepal,Gandaki Province,Pokhara,Puncture Shop,Prithvi Chowk Puncture Service,09846660770,"Prithvi Chowk, Pokhara 33700, Nepal",28.218900,83.985200,NO,Original upload (unverified)
+Nepal,Gandaki Province,Pokhara,Puncture Shop,Chipledhunga Tyre Repairs,09846770880,"Chipledhunga, Pokhara 33700, Nepal",28.207900,83.989900,NO,Original upload (unverified)
+Nepal,Gandaki Province,Pokhara,Puncture Shop,Birauta Tyre Works Pokhara,09846880990,"Birauta, Pokhara 33700, Nepal",28.192200,83.967400,NO,Original upload (unverified)
+Nepal,Gandaki Province,Pokhara,Vehicle Showroom,Sipradi Toyota Pokhara,061521901,"Prithvi Narayan Road, Pokhara 33700",28.220800,83.981400,NO,Original upload (unverified)
+Nepal,Gandaki Province,Pokhara,Vehicle Showroom,Hyundai Pokhara Showroom,061521902,"Chipledhunga, Pokhara 33700, Nepal",28.207400,83.990800,NO,Original upload (unverified)
+Nepal,Gandaki Province,Pokhara,Vehicle Showroom,Honda Pokhara Centre,061521903,"Prithvi Chowk, Pokhara 33700, Nepal",28.218600,83.984700,NO,Original upload (unverified)
+Nepal,Gandaki Province,Pokhara,Vehicle Showroom,TVS Showroom Pokhara,061521904,"Lakeside Road, Pokhara 33700, Nepal",28.211300,83.962700,NO,Original upload (unverified)
+India,Odisha,Bhubaneswar,hospital,AIIMS Bhubaneswar,,Bhubaneswar (approx. location - check on map),20.2316,85.7745,NO,Real institution name; coordinates approximate; phone not included
+India,Odisha,Bhubaneswar,hospital,Capital Hospital,,Bhubaneswar (approx. location - check on map),20.265,85.833,NO,Real institution name; coordinates approximate; phone not included
+India,Odisha,Bhubaneswar,hospital,SUM Hospital,,Bhubaneswar (approx. location - check on map),20.2837,85.7716,NO,Real institution name; coordinates approximate; phone not included
+India,Odisha,Bhubaneswar,hospital,Apollo Hospitals Bhubaneswar,,Bhubaneswar (approx. location - check on map),20.2905,85.817,NO,Real institution name; coordinates approximate; phone not included
+India,Odisha,Bhubaneswar,ambulance,Ambulance emergency number (India),108,Bhubaneswar - national/regional emergency line,20.2677,85.799,NO,National emergency number from general knowledge; confirm on official govt site
+India,Odisha,Bhubaneswar,police,Police emergency number (India),100,Bhubaneswar - national/regional emergency line,20.2677,85.799,NO,National emergency number from general knowledge; confirm on official govt site
+India,Odisha,Bhubaneswar,fire station,Fire emergency number (India),101,Bhubaneswar - national/regional emergency line,20.2677,85.799,NO,National emergency number from general knowledge; confirm on official govt site
+India,Odisha,Cuttack,hospital,SCB Medical College and Hospital,,Cuttack (approx. location - check on map),20.473,85.878,NO,Real institution name; coordinates approximate; phone not included
+India,Odisha,Cuttack,ambulance,Ambulance emergency number (India),108,Cuttack - national/regional emergency line,20.473,85.878,NO,National emergency number from general knowledge; confirm on official govt site
+India,Odisha,Cuttack,police,Police emergency number (India),100,Cuttack - national/regional emergency line,20.473,85.878,NO,National emergency number from general knowledge; confirm on official govt site
+India,Odisha,Cuttack,fire station,Fire emergency number (India),101,Cuttack - national/regional emergency line,20.473,85.878,NO,National emergency number from general knowledge; confirm on official govt site
+India,Maharashtra,Mumbai,hospital,KEM Hospital,,Mumbai (approx. location - check on map),19.0021,72.8415,NO,Real institution name; coordinates approximate; phone not included
+India,Maharashtra,Mumbai,hospital,Sion Hospital (LTMG),,Mumbai (approx. location - check on map),19.037,72.86,NO,Real institution name; coordinates approximate; phone not included
+India,Maharashtra,Mumbai,hospital,JJ Hospital,,Mumbai (approx. location - check on map),18.963,72.833,NO,Real institution name; coordinates approximate; phone not included
+India,Maharashtra,Mumbai,hospital,Lilavati Hospital,,Mumbai (approx. location - check on map),19.051,72.829,NO,Real institution name; coordinates approximate; phone not included
+India,Maharashtra,Mumbai,ambulance,Ambulance emergency number (India),108,Mumbai - national/regional emergency line,19.0133,72.8409,NO,National emergency number from general knowledge; confirm on official govt site
+India,Maharashtra,Mumbai,police,Police emergency number (India),100,Mumbai - national/regional emergency line,19.0133,72.8409,NO,National emergency number from general knowledge; confirm on official govt site
+India,Maharashtra,Mumbai,fire station,Fire emergency number (India),101,Mumbai - national/regional emergency line,19.0133,72.8409,NO,National emergency number from general knowledge; confirm on official govt site
+India,Maharashtra,Pune,hospital,Sassoon General Hospital,,Pune (approx. location - check on map),18.5275,73.874,NO,Real institution name; coordinates approximate; phone not included
+India,Maharashtra,Pune,hospital,Ruby Hall Clinic,,Pune (approx. location - check on map),18.532,73.877,NO,Real institution name; coordinates approximate; phone not included
+India,Maharashtra,Pune,ambulance,Ambulance emergency number (India),108,Pune - national/regional emergency line,18.5297,73.8755,NO,National emergency number from general knowledge; confirm on official govt site
+India,Maharashtra,Pune,police,Police emergency number (India),100,Pune - national/regional emergency line,18.5297,73.8755,NO,National emergency number from general knowledge; confirm on official govt site
+India,Maharashtra,Pune,fire station,Fire emergency number (India),101,Pune - national/regional emergency line,18.5297,73.8755,NO,National emergency number from general knowledge; confirm on official govt site
+India,Delhi,New Delhi,hospital,AIIMS New Delhi,,New Delhi (approx. location - check on map),28.5672,77.21,NO,Real institution name; coordinates approximate; phone not included
+India,Delhi,New Delhi,hospital,Safdarjung Hospital,,New Delhi (approx. location - check on map),28.568,77.206,NO,Real institution name; coordinates approximate; phone not included
+India,Delhi,New Delhi,hospital,Ram Manohar Lohia Hospital,,New Delhi (approx. location - check on map),28.626,77.2,NO,Real institution name; coordinates approximate; phone not included
+India,Delhi,New Delhi,hospital,LNJP Hospital,,New Delhi (approx. location - check on map),28.642,77.238,NO,Real institution name; coordinates approximate; phone not included
+India,Delhi,New Delhi,ambulance,Ambulance emergency number (India),108,New Delhi - national/regional emergency line,28.6008,77.2135,NO,National emergency number from general knowledge; confirm on official govt site
+India,Delhi,New Delhi,police,Police emergency number (India),100,New Delhi - national/regional emergency line,28.6008,77.2135,NO,National emergency number from general knowledge; confirm on official govt site
+India,Delhi,New Delhi,fire station,Fire emergency number (India),101,New Delhi - national/regional emergency line,28.6008,77.2135,NO,National emergency number from general knowledge; confirm on official govt site
+India,Kerala,Kochi,hospital,Amrita Hospital,,Kochi (approx. location - check on map),10.0316,76.293,NO,Real institution name; coordinates approximate; phone not included
+India,Kerala,Kochi,hospital,Aster Medcity,,Kochi (approx. location - check on map),10.042,76.279,NO,Real institution name; coordinates approximate; phone not included
+India,Kerala,Kochi,hospital,Govt Medical College Ernakulam,,Kochi (approx. location - check on map),10.054,76.319,NO,Real institution name; coordinates approximate; phone not included
+India,Kerala,Kochi,ambulance,Ambulance emergency number (India),108,Kochi - national/regional emergency line,10.0425,76.297,NO,National emergency number from general knowledge; confirm on official govt site
+India,Kerala,Kochi,police,Police emergency number (India),100,Kochi - national/regional emergency line,10.0425,76.297,NO,National emergency number from general knowledge; confirm on official govt site
+India,Kerala,Kochi,fire station,Fire emergency number (India),101,Kochi - national/regional emergency line,10.0425,76.297,NO,National emergency number from general knowledge; confirm on official govt site
+India,Kerala,Thiruvananthapuram,hospital,Government Medical College Thiruvananthapuram,,Thiruvananthapuram (approx. location - check on map),8.524,76.928,NO,Real institution name; coordinates approximate; phone not included
+India,Kerala,Thiruvananthapuram,ambulance,Ambulance emergency number (India),108,Thiruvananthapuram - national/regional emergency line,8.524,76.928,NO,National emergency number from general knowledge; confirm on official govt site
+India,Kerala,Thiruvananthapuram,police,Police emergency number (India),100,Thiruvananthapuram - national/regional emergency line,8.524,76.928,NO,National emergency number from general knowledge; confirm on official govt site
+India,Kerala,Thiruvananthapuram,fire station,Fire emergency number (India),101,Thiruvananthapuram - national/regional emergency line,8.524,76.928,NO,National emergency number from general knowledge; confirm on official govt site
+India,West Bengal,Kolkata,hospital,SSKM Hospital,,Kolkata (approx. location - check on map),22.539,88.344,NO,Real institution name; coordinates approximate; phone not included
+India,West Bengal,Kolkata,hospital,Medical College Kolkata,,Kolkata (approx. location - check on map),22.575,88.364,NO,Real institution name; coordinates approximate; phone not included
+India,West Bengal,Kolkata,hospital,AMRI Hospital Dhakuria,,Kolkata (approx. location - check on map),22.511,88.368,NO,Real institution name; coordinates approximate; phone not included
+India,West Bengal,Kolkata,ambulance,Ambulance emergency number (India),108,Kolkata - national/regional emergency line,22.5417,88.3587,NO,National emergency number from general knowledge; confirm on official govt site
+India,West Bengal,Kolkata,police,Police emergency number (India),100,Kolkata - national/regional emergency line,22.5417,88.3587,NO,National emergency number from general knowledge; confirm on official govt site
+India,West Bengal,Kolkata,fire station,Fire emergency number (India),101,Kolkata - national/regional emergency line,22.5417,88.3587,NO,National emergency number from general knowledge; confirm on official govt site
+India,Telangana,Hyderabad,hospital,NIMS,,Hyderabad (approx. location - check on map),17.425,78.451,NO,Real institution name; coordinates approximate; phone not included
+India,Telangana,Hyderabad,hospital,Osmania General Hospital,,Hyderabad (approx. location - check on map),17.372,78.474,NO,Real institution name; coordinates approximate; phone not included
+India,Telangana,Hyderabad,hospital,Gandhi Hospital,,Hyderabad (approx. location - check on map),17.422,78.493,NO,Real institution name; coordinates approximate; phone not included
+India,Telangana,Hyderabad,ambulance,Ambulance emergency number (India),108,Hyderabad - national/regional emergency line,17.4063,78.4727,NO,National emergency number from general knowledge; confirm on official govt site
+India,Telangana,Hyderabad,police,Police emergency number (India),100,Hyderabad - national/regional emergency line,17.4063,78.4727,NO,National emergency number from general knowledge; confirm on official govt site
+India,Telangana,Hyderabad,fire station,Fire emergency number (India),101,Hyderabad - national/regional emergency line,17.4063,78.4727,NO,National emergency number from general knowledge; confirm on official govt site
+India,Gujarat,Ahmedabad,hospital,Civil Hospital Ahmedabad,,Ahmedabad (approx. location - check on map),23.053,72.602,NO,Real institution name; coordinates approximate; phone not included
+India,Gujarat,Ahmedabad,hospital,SVP Hospital,,Ahmedabad (approx. location - check on map),23.039,72.566,NO,Real institution name; coordinates approximate; phone not included
+India,Gujarat,Ahmedabad,ambulance,Ambulance emergency number (India),108,Ahmedabad - national/regional emergency line,23.046,72.584,NO,National emergency number from general knowledge; confirm on official govt site
+India,Gujarat,Ahmedabad,police,Police emergency number (India),100,Ahmedabad - national/regional emergency line,23.046,72.584,NO,National emergency number from general knowledge; confirm on official govt site
+India,Gujarat,Ahmedabad,fire station,Fire emergency number (India),101,Ahmedabad - national/regional emergency line,23.046,72.584,NO,National emergency number from general knowledge; confirm on official govt site
+India,Rajasthan,Jaipur,hospital,SMS Hospital,,Jaipur (approx. location - check on map),26.906,75.818,NO,Real institution name; coordinates approximate; phone not included
+India,Rajasthan,Jaipur,hospital,Fortis Escorts Hospital,,Jaipur (approx. location - check on map),26.852,75.805,NO,Real institution name; coordinates approximate; phone not included
+India,Rajasthan,Jaipur,ambulance,Ambulance emergency number (India),108,Jaipur - national/regional emergency line,26.879,75.8115,NO,National emergency number from general knowledge; confirm on official govt site
+India,Rajasthan,Jaipur,police,Police emergency number (India),100,Jaipur - national/regional emergency line,26.879,75.8115,NO,National emergency number from general knowledge; confirm on official govt site
+India,Rajasthan,Jaipur,fire station,Fire emergency number (India),101,Jaipur - national/regional emergency line,26.879,75.8115,NO,National emergency number from general knowledge; confirm on official govt site
+India,Uttar Pradesh,Lucknow,hospital,KGMU,,Lucknow (approx. location - check on map),26.87,80.915,NO,Real institution name; coordinates approximate; phone not included
+India,Uttar Pradesh,Lucknow,hospital,SGPGIMS,,Lucknow (approx. location - check on map),26.745,80.936,NO,Real institution name; coordinates approximate; phone not included
+India,Uttar Pradesh,Lucknow,hospital,Dr RML Institute Lucknow,,Lucknow (approx. location - check on map),26.833,81.003,NO,Real institution name; coordinates approximate; phone not included
+India,Uttar Pradesh,Lucknow,ambulance,Ambulance emergency number (India),108,Lucknow - national/regional emergency line,26.816,80.9513,NO,National emergency number from general knowledge; confirm on official govt site
+India,Uttar Pradesh,Lucknow,police,Police emergency number (India),100,Lucknow - national/regional emergency line,26.816,80.9513,NO,National emergency number from general knowledge; confirm on official govt site
+India,Uttar Pradesh,Lucknow,fire station,Fire emergency number (India),101,Lucknow - national/regional emergency line,26.816,80.9513,NO,National emergency number from general knowledge; confirm on official govt site
+India,Chandigarh,Chandigarh,hospital,PGIMER,,Chandigarh (approx. location - check on map),30.764,76.776,NO,Real institution name; coordinates approximate; phone not included
+India,Chandigarh,Chandigarh,hospital,GMCH Sector 32,,Chandigarh (approx. location - check on map),30.709,76.779,NO,Real institution name; coordinates approximate; phone not included
+India,Chandigarh,Chandigarh,ambulance,Ambulance emergency number (India),108,Chandigarh - national/regional emergency line,30.7365,76.7775,NO,National emergency number from general knowledge; confirm on official govt site
+India,Chandigarh,Chandigarh,police,Police emergency number (India),100,Chandigarh - national/regional emergency line,30.7365,76.7775,NO,National emergency number from general knowledge; confirm on official govt site
+India,Chandigarh,Chandigarh,fire station,Fire emergency number (India),101,Chandigarh - national/regional emergency line,30.7365,76.7775,NO,National emergency number from general knowledge; confirm on official govt site
+Pakistan,Sindh,Karachi,hospital,Jinnah Postgraduate Medical Centre,,Karachi (approx. location - check on map),24.853,67.045,NO,Real institution name; coordinates approximate; phone not included
+Pakistan,Sindh,Karachi,hospital,Aga Khan University Hospital,,Karachi (approx. location - check on map),24.892,67.075,NO,Real institution name; coordinates approximate; phone not included
+Pakistan,Sindh,Karachi,hospital,Civil Hospital Karachi,,Karachi (approx. location - check on map),24.858,67.01,NO,Real institution name; coordinates approximate; phone not included
+Pakistan,Sindh,Karachi,ambulance,Ambulance emergency number (Pakistan),115,Karachi - national/regional emergency line,24.8677,67.0433,NO,National emergency number from general knowledge; confirm on official govt site
+Pakistan,Sindh,Karachi,police,Police emergency number (Pakistan),15,Karachi - national/regional emergency line,24.8677,67.0433,NO,National emergency number from general knowledge; confirm on official govt site
+Pakistan,Sindh,Karachi,fire station,Fire emergency number (Pakistan),16,Karachi - national/regional emergency line,24.8677,67.0433,NO,National emergency number from general knowledge; confirm on official govt site
+Pakistan,Punjab,Lahore,hospital,Mayo Hospital,,Lahore (approx. location - check on map),31.574,74.315,NO,Real institution name; coordinates approximate; phone not included
+Pakistan,Punjab,Lahore,hospital,Jinnah Hospital Lahore,,Lahore (approx. location - check on map),31.482,74.299,NO,Real institution name; coordinates approximate; phone not included
+Pakistan,Punjab,Lahore,ambulance,Ambulance emergency number (Pakistan),115,Lahore - national/regional emergency line,31.528,74.307,NO,National emergency number from general knowledge; confirm on official govt site
+Pakistan,Punjab,Lahore,police,Police emergency number (Pakistan),15,Lahore - national/regional emergency line,31.528,74.307,NO,National emergency number from general knowledge; confirm on official govt site
+Pakistan,Punjab,Lahore,fire station,Fire emergency number (Pakistan),16,Lahore - national/regional emergency line,31.528,74.307,NO,National emergency number from general knowledge; confirm on official govt site
+Pakistan,Islamabad Capital Territory,Islamabad,hospital,PIMS Hospital,,Islamabad (approx. location - check on map),33.705,73.053,NO,Real institution name; coordinates approximate; phone not included
+Pakistan,Islamabad Capital Territory,Islamabad,ambulance,Ambulance emergency number (Pakistan),115,Islamabad - national/regional emergency line,33.705,73.053,NO,National emergency number from general knowledge; confirm on official govt site
+Pakistan,Islamabad Capital Territory,Islamabad,police,Police emergency number (Pakistan),15,Islamabad - national/regional emergency line,33.705,73.053,NO,National emergency number from general knowledge; confirm on official govt site
+Pakistan,Islamabad Capital Territory,Islamabad,fire station,Fire emergency number (Pakistan),16,Islamabad - national/regional emergency line,33.705,73.053,NO,National emergency number from general knowledge; confirm on official govt site
+UAE,Dubai,Dubai,hospital,Rashid Hospital,,Dubai (approx. location - check on map),25.237,55.318,NO,Real institution name; coordinates approximate; phone not included
+UAE,Dubai,Dubai,hospital,Dubai Hospital,,Dubai (approx. location - check on map),25.274,55.314,NO,Real institution name; coordinates approximate; phone not included
+UAE,Dubai,Dubai,ambulance,Ambulance emergency number (UAE),998,Dubai - national/regional emergency line,25.2555,55.316,NO,National emergency number from general knowledge; confirm on official govt site
+UAE,Dubai,Dubai,police,Police emergency number (UAE),999,Dubai - national/regional emergency line,25.2555,55.316,NO,National emergency number from general knowledge; confirm on official govt site
+UAE,Dubai,Dubai,fire station,Fire emergency number (UAE),997,Dubai - national/regional emergency line,25.2555,55.316,NO,National emergency number from general knowledge; confirm on official govt site
+UAE,Abu Dhabi,Abu Dhabi,hospital,Sheikh Khalifa Medical City,,Abu Dhabi (approx. location - check on map),24.465,54.363,NO,Real institution name; coordinates approximate; phone not included
+UAE,Abu Dhabi,Abu Dhabi,hospital,Cleveland Clinic Abu Dhabi,,Abu Dhabi (approx. location - check on map),24.501,54.389,NO,Real institution name; coordinates approximate; phone not included
+UAE,Abu Dhabi,Abu Dhabi,ambulance,Ambulance emergency number (UAE),998,Abu Dhabi - national/regional emergency line,24.483,54.376,NO,National emergency number from general knowledge; confirm on official govt site
+UAE,Abu Dhabi,Abu Dhabi,police,Police emergency number (UAE),999,Abu Dhabi - national/regional emergency line,24.483,54.376,NO,National emergency number from general knowledge; confirm on official govt site
+UAE,Abu Dhabi,Abu Dhabi,fire station,Fire emergency number (UAE),997,Abu Dhabi - national/regional emergency line,24.483,54.376,NO,National emergency number from general knowledge; confirm on official govt site
+Singapore,Singapore,Singapore,hospital,Singapore General Hospital,,Singapore (approx. location - check on map),1.279,103.835,NO,Real institution name; coordinates approximate; phone not included
+Singapore,Singapore,Singapore,hospital,Tan Tock Seng Hospital,,Singapore (approx. location - check on map),1.3213,103.8456,NO,Real institution name; coordinates approximate; phone not included
+Singapore,Singapore,Singapore,hospital,National University Hospital,,Singapore (approx. location - check on map),1.294,103.783,NO,Real institution name; coordinates approximate; phone not included
+Singapore,Singapore,Singapore,ambulance,Ambulance emergency number (Singapore),995,Singapore - national/regional emergency line,1.2981,103.8212,NO,National emergency number from general knowledge; confirm on official govt site
+Singapore,Singapore,Singapore,police,Police emergency number (Singapore),999,Singapore - national/regional emergency line,1.2981,103.8212,NO,National emergency number from general knowledge; confirm on official govt site
+Singapore,Singapore,Singapore,fire station,Fire emergency number (Singapore),995,Singapore - national/regional emergency line,1.2981,103.8212,NO,National emergency number from general knowledge; confirm on official govt site
+Malaysia,Kuala Lumpur,Kuala Lumpur,hospital,Hospital Kuala Lumpur,,Kuala Lumpur (approx. location - check on map),3.171,101.702,NO,Real institution name; coordinates approximate; phone not included
+Malaysia,Kuala Lumpur,Kuala Lumpur,hospital,UMMC,,Kuala Lumpur (approx. location - check on map),3.113,101.656,NO,Real institution name; coordinates approximate; phone not included
+Malaysia,Kuala Lumpur,Kuala Lumpur,ambulance,Ambulance emergency number (Malaysia),999,Kuala Lumpur - national/regional emergency line,3.142,101.679,NO,National emergency number from general knowledge; confirm on official govt site
+Malaysia,Kuala Lumpur,Kuala Lumpur,police,Police emergency number (Malaysia),999,Kuala Lumpur - national/regional emergency line,3.142,101.679,NO,National emergency number from general knowledge; confirm on official govt site
+Malaysia,Kuala Lumpur,Kuala Lumpur,fire station,Fire emergency number (Malaysia),994,Kuala Lumpur - national/regional emergency line,3.142,101.679,NO,National emergency number from general knowledge; confirm on official govt site
+Thailand,Bangkok,Bangkok,hospital,Siriraj Hospital,,Bangkok (approx. location - check on map),13.759,100.485,NO,Real institution name; coordinates approximate; phone not included
+Thailand,Bangkok,Bangkok,hospital,Chulalongkorn Hospital,,Bangkok (approx. location - check on map),13.733,100.536,NO,Real institution name; coordinates approximate; phone not included
+Thailand,Bangkok,Bangkok,hospital,Ramathibodi Hospital,,Bangkok (approx. location - check on map),13.765,100.526,NO,Real institution name; coordinates approximate; phone not included
+Thailand,Bangkok,Bangkok,ambulance,Ambulance emergency number (Thailand),1669,Bangkok - national/regional emergency line,13.7523,100.5157,NO,National emergency number from general knowledge; confirm on official govt site
+Thailand,Bangkok,Bangkok,police,Police emergency number (Thailand),191,Bangkok - national/regional emergency line,13.7523,100.5157,NO,National emergency number from general knowledge; confirm on official govt site
+Thailand,Bangkok,Bangkok,fire station,Fire emergency number (Thailand),199,Bangkok - national/regional emergency line,13.7523,100.5157,NO,National emergency number from general knowledge; confirm on official govt site
+Indonesia,DKI Jakarta,Jakarta,hospital,RSCM,,Jakarta (approx. location - check on map),-6.197,106.848,NO,Real institution name; coordinates approximate; phone not included
+Indonesia,DKI Jakarta,Jakarta,hospital,RS Fatmawati,,Jakarta (approx. location - check on map),-6.292,106.797,NO,Real institution name; coordinates approximate; phone not included
+Indonesia,DKI Jakarta,Jakarta,ambulance,Ambulance emergency number (Indonesia),118,Jakarta - national/regional emergency line,-6.2445,106.8225,NO,National emergency number from general knowledge; confirm on official govt site
+Indonesia,DKI Jakarta,Jakarta,police,Police emergency number (Indonesia),110,Jakarta - national/regional emergency line,-6.2445,106.8225,NO,National emergency number from general knowledge; confirm on official govt site
+Indonesia,DKI Jakarta,Jakarta,fire station,Fire emergency number (Indonesia),113,Jakarta - national/regional emergency line,-6.2445,106.8225,NO,National emergency number from general knowledge; confirm on official govt site
+USA,New York,New York City,hospital,Bellevue Hospital,,New York City (approx. location - check on map),40.739,-73.974,NO,Real institution name; coordinates approximate; phone not included
+USA,New York,New York City,ambulance,Ambulance emergency number (USA),911,New York City - national/regional emergency line,40.739,-73.974,NO,National emergency number from general knowledge; confirm on official govt site
+USA,New York,New York City,police,Police emergency number (USA),911,New York City - national/regional emergency line,40.739,-73.974,NO,National emergency number from general knowledge; confirm on official govt site
+USA,New York,New York City,fire station,Fire emergency number (USA),911,New York City - national/regional emergency line,40.739,-73.974,NO,National emergency number from general knowledge; confirm on official govt site
+USA,Texas,Houston,hospital,Memorial Hermann-Texas Medical Center,,Houston (approx. location - check on map),29.712,-95.397,NO,Real institution name; coordinates approximate; phone not included
+USA,Texas,Houston,ambulance,Ambulance emergency number (USA),911,Houston - national/regional emergency line,29.712,-95.397,NO,National emergency number from general knowledge; confirm on official govt site
+USA,Texas,Houston,police,Police emergency number (USA),911,Houston - national/regional emergency line,29.712,-95.397,NO,National emergency number from general knowledge; confirm on official govt site
+USA,Texas,Houston,fire station,Fire emergency number (USA),911,Houston - national/regional emergency line,29.712,-95.397,NO,National emergency number from general knowledge; confirm on official govt site
+USA,California,Los Angeles,hospital,LAC+USC Medical Center,,Los Angeles (approx. location - check on map),34.058,-118.209,NO,Real institution name; coordinates approximate; phone not included
+USA,California,Los Angeles,ambulance,Ambulance emergency number (USA),911,Los Angeles - national/regional emergency line,34.058,-118.209,NO,National emergency number from general knowledge; confirm on official govt site
+USA,California,Los Angeles,police,Police emergency number (USA),911,Los Angeles - national/regional emergency line,34.058,-118.209,NO,National emergency number from general knowledge; confirm on official govt site
+USA,California,Los Angeles,fire station,Fire emergency number (USA),911,Los Angeles - national/regional emergency line,34.058,-118.209,NO,National emergency number from general knowledge; confirm on official govt site
+USA,Illinois,Chicago,hospital,Stroger Hospital of Cook County,,Chicago (approx. location - check on map),41.875,-87.675,NO,Real institution name; coordinates approximate; phone not included
+USA,Illinois,Chicago,ambulance,Ambulance emergency number (USA),911,Chicago - national/regional emergency line,41.875,-87.675,NO,National emergency number from general knowledge; confirm on official govt site
+USA,Illinois,Chicago,police,Police emergency number (USA),911,Chicago - national/regional emergency line,41.875,-87.675,NO,National emergency number from general knowledge; confirm on official govt site
+USA,Illinois,Chicago,fire station,Fire emergency number (USA),911,Chicago - national/regional emergency line,41.875,-87.675,NO,National emergency number from general knowledge; confirm on official govt site
+UK,England,London,hospital,St Thomas' Hospital,,London (approx. location - check on map),51.499,-0.118,NO,Real institution name; coordinates approximate; phone not included
+UK,England,London,hospital,Royal London Hospital,,London (approx. location - check on map),51.5183,-0.059,NO,Real institution name; coordinates approximate; phone not included
+UK,England,London,hospital,King's College Hospital,,London (approx. location - check on map),51.468,-0.093,NO,Real institution name; coordinates approximate; phone not included
+UK,England,London,ambulance,Ambulance emergency number (UK),999,London - national/regional emergency line,51.4951,-0.09,NO,National emergency number from general knowledge; confirm on official govt site
+UK,England,London,police,Police emergency number (UK),999,London - national/regional emergency line,51.4951,-0.09,NO,National emergency number from general knowledge; confirm on official govt site
+UK,England,London,fire station,Fire emergency number (UK),999,London - national/regional emergency line,51.4951,-0.09,NO,National emergency number from general knowledge; confirm on official govt site
+UK,England,Manchester,hospital,Manchester Royal Infirmary,,Manchester (approx. location - check on map),53.462,-2.227,NO,Real institution name; coordinates approximate; phone not included
+UK,England,Manchester,ambulance,Ambulance emergency number (UK),999,Manchester - national/regional emergency line,53.462,-2.227,NO,National emergency number from general knowledge; confirm on official govt site
+UK,England,Manchester,police,Police emergency number (UK),999,Manchester - national/regional emergency line,53.462,-2.227,NO,National emergency number from general knowledge; confirm on official govt site
+UK,England,Manchester,fire station,Fire emergency number (UK),999,Manchester - national/regional emergency line,53.462,-2.227,NO,National emergency number from general knowledge; confirm on official govt site
+Australia,New South Wales,Sydney,hospital,Royal Prince Alfred Hospital,,Sydney (approx. location - check on map),-33.889,151.183,NO,Real institution name; coordinates approximate; phone not included
+Australia,New South Wales,Sydney,hospital,St Vincent's Hospital Sydney,,Sydney (approx. location - check on map),-33.88,151.221,NO,Real institution name; coordinates approximate; phone not included
+Australia,New South Wales,Sydney,ambulance,Ambulance emergency number (Australia),000,Sydney - national/regional emergency line,-33.8845,151.202,NO,National emergency number from general knowledge; confirm on official govt site
+Australia,New South Wales,Sydney,police,Police emergency number (Australia),000,Sydney - national/regional emergency line,-33.8845,151.202,NO,National emergency number from general knowledge; confirm on official govt site
+Australia,New South Wales,Sydney,fire station,Fire emergency number (Australia),000,Sydney - national/regional emergency line,-33.8845,151.202,NO,National emergency number from general knowledge; confirm on official govt site
+Australia,Victoria,Melbourne,hospital,Royal Melbourne Hospital,,Melbourne (approx. location - check on map),-37.799,144.956,NO,Real institution name; coordinates approximate; phone not included
+Australia,Victoria,Melbourne,hospital,The Alfred,,Melbourne (approx. location - check on map),-37.846,144.982,NO,Real institution name; coordinates approximate; phone not included
+Australia,Victoria,Melbourne,ambulance,Ambulance emergency number (Australia),000,Melbourne - national/regional emergency line,-37.8225,144.969,NO,National emergency number from general knowledge; confirm on official govt site
+Australia,Victoria,Melbourne,police,Police emergency number (Australia),000,Melbourne - national/regional emergency line,-37.8225,144.969,NO,National emergency number from general knowledge; confirm on official govt site
+Australia,Victoria,Melbourne,fire station,Fire emergency number (Australia),000,Melbourne - national/regional emergency line,-37.8225,144.969,NO,National emergency number from general knowledge; confirm on official govt site
+Canada,Ontario,Toronto,hospital,Toronto General Hospital,,Toronto (approx. location - check on map),43.659,-79.388,NO,Real institution name; coordinates approximate; phone not included
+Canada,Ontario,Toronto,hospital,Sunnybrook Health Sciences Centre,,Toronto (approx. location - check on map),43.722,-79.376,NO,Real institution name; coordinates approximate; phone not included
+Canada,Ontario,Toronto,ambulance,Ambulance emergency number (Canada),911,Toronto - national/regional emergency line,43.6905,-79.382,NO,National emergency number from general knowledge; confirm on official govt site
+Canada,Ontario,Toronto,police,Police emergency number (Canada),911,Toronto - national/regional emergency line,43.6905,-79.382,NO,National emergency number from general knowledge; confirm on official govt site
+Canada,Ontario,Toronto,fire station,Fire emergency number (Canada),911,Toronto - national/regional emergency line,43.6905,-79.382,NO,National emergency number from general knowledge; confirm on official govt site
+Canada,British Columbia,Vancouver,hospital,Vancouver General Hospital,,Vancouver (approx. location - check on map),49.263,-123.124,NO,Real institution name; coordinates approximate; phone not included
+Canada,British Columbia,Vancouver,ambulance,Ambulance emergency number (Canada),911,Vancouver - national/regional emergency line,49.263,-123.124,NO,National emergency number from general knowledge; confirm on official govt site
+Canada,British Columbia,Vancouver,police,Police emergency number (Canada),911,Vancouver - national/regional emergency line,49.263,-123.124,NO,National emergency number from general knowledge; confirm on official govt site
+Canada,British Columbia,Vancouver,fire station,Fire emergency number (Canada),911,Vancouver - national/regional emergency line,49.263,-123.124,NO,National emergency number from general knowledge; confirm on official govt site
+Kenya,Nairobi,Nairobi,hospital,Kenyatta National Hospital,,Nairobi (approx. location - check on map),-1.301,36.807,NO,Real institution name; coordinates approximate; phone not included
+Kenya,Nairobi,Nairobi,ambulance,Ambulance emergency number (Kenya),999,Nairobi - national/regional emergency line,-1.301,36.807,NO,National emergency number from general knowledge; confirm on official govt site
+Kenya,Nairobi,Nairobi,police,Police emergency number (Kenya),999,Nairobi - national/regional emergency line,-1.301,36.807,NO,National emergency number from general knowledge; confirm on official govt site
+Kenya,Nairobi,Nairobi,fire station,Fire emergency number (Kenya),999,Nairobi - national/regional emergency line,-1.301,36.807,NO,National emergency number from general knowledge; confirm on official govt site
+Nigeria,Lagos,Lagos,hospital,Lagos University Teaching Hospital,,Lagos (approx. location - check on map),6.519,3.36,NO,Real institution name; coordinates approximate; phone not included
+Nigeria,Lagos,Lagos,ambulance,Ambulance emergency number (Nigeria),112,Lagos - national/regional emergency line,6.519,3.36,NO,National emergency number from general knowledge; confirm on official govt site
+Nigeria,Lagos,Lagos,police,Police emergency number (Nigeria),112,Lagos - national/regional emergency line,6.519,3.36,NO,National emergency number from general knowledge; confirm on official govt site
+Nigeria,Lagos,Lagos,fire station,Fire emergency number (Nigeria),112,Lagos - national/regional emergency line,6.519,3.36,NO,National emergency number from general knowledge; confirm on official govt site
+South Africa,Gauteng,Johannesburg,hospital,Charlotte Maxeke Hospital,,Johannesburg (approx. location - check on map),-26.179,28.045,NO,Real institution name; coordinates approximate; phone not included
+South Africa,Gauteng,Johannesburg,hospital,Chris Hani Baragwanath Hospital,,Johannesburg (approx. location - check on map),-26.263,27.942,NO,Real institution name; coordinates approximate; phone not included
+South Africa,Gauteng,Johannesburg,ambulance,Ambulance emergency number (South Africa),10177,Johannesburg - national/regional emergency line,-26.221,27.9935,NO,National emergency number from general knowledge; confirm on official govt site
+South Africa,Gauteng,Johannesburg,police,Police emergency number (South Africa),10111,Johannesburg - national/regional emergency line,-26.221,27.9935,NO,National emergency number from general knowledge; confirm on official govt site
+South Africa,Gauteng,Johannesburg,fire station,Fire emergency number (South Africa),10177,Johannesburg - national/regional emergency line,-26.221,27.9935,NO,National emergency number from general knowledge; confirm on official govt site
+South Africa,Western Cape,Cape Town,hospital,Groote Schuur Hospital,,Cape Town (approx. location - check on map),-33.941,18.464,NO,Real institution name; coordinates approximate; phone not included
+South Africa,Western Cape,Cape Town,ambulance,Ambulance emergency number (South Africa),10177,Cape Town - national/regional emergency line,-33.941,18.464,NO,National emergency number from general knowledge; confirm on official govt site
+South Africa,Western Cape,Cape Town,police,Police emergency number (South Africa),10111,Cape Town - national/regional emergency line,-33.941,18.464,NO,National emergency number from general knowledge; confirm on official govt site
+South Africa,Western Cape,Cape Town,fire station,Fire emergency number (South Africa),10177,Cape Town - national/regional emergency line,-33.941,18.464,NO,National emergency number from general knowledge; confirm on official govt site
+Qatar,Doha,Doha,hospital,Hamad General Hospital,,Doha (approx. location - check on map),25.293,51.503,NO,Real institution name; coordinates approximate; phone not included
+Qatar,Doha,Doha,ambulance,Ambulance emergency number (Qatar),999,Doha - national/regional emergency line,25.293,51.503,NO,National emergency number from general knowledge; confirm on official govt site
+Qatar,Doha,Doha,police,Police emergency number (Qatar),999,Doha - national/regional emergency line,25.293,51.503,NO,National emergency number from general knowledge; confirm on official govt site
+Qatar,Doha,Doha,fire station,Fire emergency number (Qatar),999,Doha - national/regional emergency line,25.293,51.503,NO,National emergency number from general knowledge; confirm on official govt site
+Egypt,Cairo,Cairo,hospital,Kasr Al Ainy Hospital,,Cairo (approx. location - check on map),30.03,31.229,NO,Real institution name; coordinates approximate; phone not included
+Egypt,Cairo,Cairo,ambulance,Ambulance emergency number (Egypt),123,Cairo - national/regional emergency line,30.03,31.229,NO,National emergency number from general knowledge; confirm on official govt site
+Egypt,Cairo,Cairo,police,Police emergency number (Egypt),122,Cairo - national/regional emergency line,30.03,31.229,NO,National emergency number from general knowledge; confirm on official govt site
+Egypt,Cairo,Cairo,fire station,Fire emergency number (Egypt),180,Cairo - national/regional emergency line,30.03,31.229,NO,National emergency number from general knowledge; confirm on official govt site
+Philippines,Metro Manila,Manila,hospital,Philippine General Hospital,,Manila (approx. location - check on map),14.578,120.986,NO,Real institution name; coordinates approximate; phone not included
+Philippines,Metro Manila,Manila,ambulance,Ambulance emergency number (Philippines),911,Manila - national/regional emergency line,14.578,120.986,NO,National emergency number from general knowledge; confirm on official govt site
+Philippines,Metro Manila,Manila,police,Police emergency number (Philippines),911,Manila - national/regional emergency line,14.578,120.986,NO,National emergency number from general knowledge; confirm on official govt site
+Philippines,Metro Manila,Manila,fire station,Fire emergency number (Philippines),911,Manila - national/regional emergency line,14.578,120.986,NO,National emergency number from general knowledge; confirm on official govt site
+Japan,Tokyo,Tokyo,hospital,St. Luke's International Hospital,,Tokyo (approx. location - check on map),35.668,139.779,NO,Real institution name; coordinates approximate; phone not included
+Japan,Tokyo,Tokyo,hospital,University of Tokyo Hospital,,Tokyo (approx. location - check on map),35.712,139.764,NO,Real institution name; coordinates approximate; phone not included
+Japan,Tokyo,Tokyo,ambulance,Ambulance emergency number (Japan),119,Tokyo - national/regional emergency line,35.69,139.7715,NO,National emergency number from general knowledge; confirm on official govt site
+Japan,Tokyo,Tokyo,police,Police emergency number (Japan),110,Tokyo - national/regional emergency line,35.69,139.7715,NO,National emergency number from general knowledge; confirm on official govt site
+Japan,Tokyo,Tokyo,fire station,Fire emergency number (Japan),119,Tokyo - national/regional emergency line,35.69,139.7715,NO,National emergency number from general knowledge; confirm on official govt site
+Germany,Berlin,Berlin,hospital,Charite Berlin,,Berlin (approx. location - check on map),52.526,13.377,NO,Real institution name; coordinates approximate; phone not included
+Germany,Berlin,Berlin,ambulance,Ambulance emergency number (Germany),112,Berlin - national/regional emergency line,52.526,13.377,NO,National emergency number from general knowledge; confirm on official govt site
+Germany,Berlin,Berlin,police,Police emergency number (Germany),110,Berlin - national/regional emergency line,52.526,13.377,NO,National emergency number from general knowledge; confirm on official govt site
+Germany,Berlin,Berlin,fire station,Fire emergency number (Germany),112,Berlin - national/regional emergency line,52.526,13.377,NO,National emergency number from general knowledge; confirm on official govt site
+France,Ile-de-France,Paris,hospital,Pitie-Salpetriere Hospital,,Paris (approx. location - check on map),48.839,2.364,NO,Real institution name; coordinates approximate; phone not included
+France,Ile-de-France,Paris,ambulance,Ambulance emergency number (France),15,Paris - national/regional emergency line,48.839,2.364,NO,National emergency number from general knowledge; confirm on official govt site
+France,Ile-de-France,Paris,police,Police emergency number (France),17,Paris - national/regional emergency line,48.839,2.364,NO,National emergency number from general knowledge; confirm on official govt site
+France,Ile-de-France,Paris,fire station,Fire emergency number (France),18,Paris - national/regional emergency line,48.839,2.364,NO,National emergency number from general knowledge; confirm on official govt site

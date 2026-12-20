@@ -1,0 +1,36 @@
+<!doctype html><html><body style="margin:0;font:14px sans-serif;background:transparent;color:#888">
+<button id="en" style="padding:8px 14px;border-radius:10px;border:1px solid #889;cursor:pointer;font-weight:600">
+Enable motion sensors</button> <span id="st">sensors off</span>
+<script>
+function send(type, data){ window.parent.postMessage(Object.assign({isStreamlitMessage:true,type:type}, data), "*"); }
+var buf=[], seq=0, on=false, perm="idle", got=0, started=0;
+send("streamlit:componentReady",{apiVersion:1});
+send("streamlit:setFrameHeight",{height:48});
+function onMotion(e){
+  var a=e.accelerationIncludingGravity, r=e.rotationRate;
+  if(!a || a.x===null || a.x===undefined) return;
+  got++;
+  buf.push([performance.now()/1000, a.x||0, a.y||0, a.z||0,
+            r?(r.alpha||0):0, r?(r.beta||0):0, r?(r.gamma||0):0]);
+  if(buf.length>600) buf.shift();
+}
+async function enable(){
+  var st=document.getElementById("st");
+  try{
+    if(typeof DeviceMotionEvent==="undefined"){ perm="unsupported"; st.textContent="no motion sensor in this browser"; return; }
+    if(typeof DeviceMotionEvent.requestPermission==="function"){
+      var r=await DeviceMotionEvent.requestPermission();
+      if(r!=="granted"){ perm="denied"; st.textContent="permission denied"; return; }
+    }
+    window.addEventListener("devicemotion", onMotion);
+    on=true; perm="granted"; started=Date.now(); st.textContent="sensors on";
+  }catch(err){ perm="error"; st.textContent="error: "+err; }
+}
+document.getElementById("en").addEventListener("click", enable);
+setInterval(function(){
+  if(!on) return;
+  var out=buf.splice(0, buf.length); seq++;
+  if(got===0 && Date.now()-started>3000){ perm="no-data"; document.getElementById("st").textContent="no sensor data (use a phone over HTTPS)"; }
+  send("streamlit:setComponentValue",{value:{seq:seq,perm:perm,samples:out},dataType:"json"});
+}, 1000);
+</script></body></html>

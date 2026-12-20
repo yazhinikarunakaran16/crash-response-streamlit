@@ -1532,6 +1532,138 @@ if ss.get("show_admin_panel", False):
                     st.caption("Privacy: visitor names, IP addresses, phone numbers, exact addresses, GPS coordinates and full AI questions are not stored. Session counts are not verified unique people. Emergency calls cannot be confirmed by this website.")
                 except Exception as exc:
                     st.error(f"Could not load analytics: {str(exc)[:180]}")
+
+
+# ---------------------------- FORM + STATUS MESSAGE CONTRAST FIX ----------------------------
+# Keep multiselect/selectbox controls and saved-handover messages readable
+# in both themes. These selectors are intentionally placed at the end so
+# they override earlier broad theme rules.
+if st.session_state.site_theme == "Dark":
+    form_bg = "#1b2a40"
+    form_text = "#f2f5fa"
+    form_border = "#46566e"
+    menu_bg = "#182438"
+    success_bg, success_text, success_border = "#123c31", "#d9fbe9", "#24785d"
+    info_bg, info_text, info_border = "#193451", "#e0f0ff", "#376b9b"
+    warning_bg, warning_text, warning_border = "#40331d", "#ffedc2", "#80652e"
+    error_bg, error_text, error_border = "#421f28", "#ffe2e5", "#91404b"
+else:
+    form_bg = "#ffffff"
+    form_text = "#172033"
+    form_border = "#cbd5e1"
+    menu_bg = "#ffffff"
+    success_bg, success_text, success_border = "#e8f7ef", "#14532d", "#86c9a2"
+    info_bg, info_text, info_border = "#edf5ff", "#174477", "#a9c9ef"
+    warning_bg, warning_text, warning_border = "#fff7e6", "#754c00", "#e8c879"
+    error_bg, error_text, error_border = "#fff0f0", "#8b1e2d", "#e5a3aa"
+
+st.markdown(f"""
+<style>
+/* Multiselect and selectbox: readable field, selected values and dropdown. */
+.stApp div[data-testid="stMultiSelect"] [data-baseweb="select"] > div,
+.stApp div[data-testid="stSelectbox"] [data-baseweb="select"] > div {{
+    background: {form_bg} !important;
+    color: {form_text} !important;
+    border: 1px solid {form_border} !important;
+    color-scheme: {'dark' if st.session_state.site_theme == 'Dark' else 'light'} !important;
+    opacity: 1 !important;
+}}
+.stApp div[data-testid="stMultiSelect"] input,
+.stApp div[data-testid="stSelectbox"] input {{
+    color: {form_text} !important;
+    -webkit-text-fill-color: {form_text} !important;
+    caret-color: {form_text} !important;
+    opacity: 1 !important;
+}}
+.stApp div[data-testid="stMultiSelect"] [data-baseweb="tag"] {{
+    background: #e5484d !important;
+    color: #ffffff !important;
+}}
+.stApp div[data-testid="stMultiSelect"] [data-baseweb="tag"] *,
+.stApp div[data-testid="stMultiSelect"] [data-baseweb="tag"] svg {{
+    color: #ffffff !important;
+    fill: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+}}
+.stApp [data-baseweb="popover"],
+.stApp [data-baseweb="menu"],
+.stApp ul[role="listbox"] {{
+    background: {menu_bg} !important;
+    color: {form_text} !important;
+}}
+.stApp [role="option"],
+.stApp [role="listbox"] * {{
+    color: {form_text} !important;
+    -webkit-text-fill-color: {form_text} !important;
+}}
+.stApp [role="option"]:hover {{
+    background: {'#293b55' if st.session_state.site_theme == 'Dark' else '#edf2f8'} !important;
+}}
+
+/* Text area inside the first-responder handover form. */
+.stApp div[data-testid="stTextArea"] textarea {{
+    background: {form_bg} !important;
+    color: {form_text} !important;
+    -webkit-text-fill-color: {form_text} !important;
+    border: 1px solid {form_border} !important;
+    opacity: 1 !important;
+}}
+.stApp div[data-testid="stTextArea"] textarea::placeholder {{
+    color: {'#aab6c8' if st.session_state.site_theme == 'Dark' else '#687386'} !important;
+    -webkit-text-fill-color: {'#aab6c8' if st.session_state.site_theme == 'Dark' else '#687386'} !important;
+    opacity: 1 !important;
+}}
+
+/* Explicit status-message colors; avoid dark text on dark green/blue bars. */
+.stApp [data-testid="stAlert"]:has([data-testid="stAlertContentSuccess"]),
+.stApp [data-testid="stNotification"]:has([data-testid="stAlertContentSuccess"]) {{
+    background: {success_bg} !important;
+    border: 1px solid {success_border} !important;
+}}
+.stApp [data-testid="stAlert"]:has([data-testid="stAlertContentInfo"]),
+.stApp [data-testid="stNotification"]:has([data-testid="stAlertContentInfo"]) {{
+    background: {info_bg} !important;
+    border: 1px solid {info_border} !important;
+}}
+.stApp [data-testid="stAlert"]:has([data-testid="stAlertContentWarning"]),
+.stApp [data-testid="stNotification"]:has([data-testid="stAlertContentWarning"]) {{
+    background: {warning_bg} !important;
+    border: 1px solid {warning_border} !important;
+}}
+.stApp [data-testid="stAlert"]:has([data-testid="stAlertContentError"]),
+.stApp [data-testid="stNotification"]:has([data-testid="stAlertContentError"]) {{
+    background: {error_bg} !important;
+    border: 1px solid {error_border} !important;
+}}
+.stApp [data-testid="stAlert"] *,
+.stApp [data-testid="stNotification"] *,
+.stApp [data-baseweb="notification"] * {{
+    opacity: 1 !important;
+}}
+/* The saved handover confirmation should always be legible. */
+.stApp [data-testid="stAlert"] [data-testid="stAlertContentSuccess"] *,
+.stApp [data-testid="stNotification"] [data-testid="stAlertContentSuccess"] * {{
+    color: {success_text} !important;
+    -webkit-text-fill-color: {success_text} !important;
+}}
+.stApp [data-testid="stAlert"] [data-testid="stAlertContentInfo"] *,
+.stApp [data-testid="stNotification"] [data-testid="stAlertContentInfo"] * {{
+    color: {info_text} !important;
+    -webkit-text-fill-color: {info_text} !important;
+}}
+.stApp [data-testid="stAlert"] [data-testid="stAlertContentWarning"] *,
+.stApp [data-testid="stNotification"] [data-testid="stAlertContentWarning"] * {{
+    color: {warning_text} !important;
+    -webkit-text-fill-color: {warning_text} !important;
+}}
+.stApp [data-testid="stAlert"] [data-testid="stAlertContentError"] *,
+.stApp [data-testid="stNotification"] [data-testid="stAlertContentError"] * {{
+    color: {error_text} !important;
+    -webkit-text-fill-color: {error_text} !important;
+}}
+</style>
+""", unsafe_allow_html=True)
+
 st.markdown("""
 <div style="text-align:center;color:#8993a2;font-size:12px;padding:12px 0 0">ROAD GUARD · Emergency response support</div>
 """, unsafe_allow_html=True)

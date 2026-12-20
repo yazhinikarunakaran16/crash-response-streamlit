@@ -82,23 +82,23 @@ Explore the application interface and its major functionalities.
 
 ### 5.1 Home Page
 
-![NEXORA Home Page](screenshots/home-page.webp)
+![NEXORA Home Page](screenshots/home-page.png)
 
 ### 5.2 Nearby Emergency Services
 
-![Nearby Emergency Services](screenshots/nearby-emergency-services.webp)
+![Nearby Emergency Services](screenshots/nearby-emergency-services.png)
 
 ### 5.3 Location Map and Emergency Message
 
-![Location Map and Emergency Message](screenshots/location-map-emergency-message.webp)
+![Location Map and Emergency Message](screenshots/location-map-emergency-message.png)
 
 ### 5.4 Crash Detection and AI Assistant
 
-![Crash Detection and AI Assistant](screenshots/crash-detection-ai-assistant.webp)
+![Crash Detection and AI Assistant](screenshots/crash-detection-ai-assistant.png)
 
 ### 5.5 Voice Assistant
 
-![Voice Assistant](screenshots/voice-assistant.webp)
+![Voice Assistant](screenshots/voice-assistant.png)
 
 ## 06. SYSTEM WORKFLOW
 

@@ -1,3 +1,4 @@
+import base64
 import csv
 import math
 import os
@@ -10,6 +11,7 @@ from io import BytesIO
 import folium
 import requests
 import streamlit as st
+import streamlit.components.v1 as components
 from streamlit_folium import st_folium
 
 # Optional packages
@@ -34,7 +36,7 @@ except Exception:
     get_geolocation = None
     HAS_GPS = False
 
-st.set_page_config(page_title="Road Guard", page_icon="🚘", layout="wide")
+st.set_page_config(page_title="Road Guard", page_icon="🚘", layout="wide", initial_sidebar_state="expanded")
 
 # Initialize session state before any widget references it.
 ss = st.session_state
@@ -48,6 +50,12 @@ ss.setdefault("show_ai_audio", False)
 ss.setdefault("show_admin_panel", False)
 ss.setdefault("admin_unlocked", False)
 ss.setdefault("roadguard_session_id", str(uuid.uuid4()))
+ss.setdefault("incident", None)
+ss.setdefault("handover", None)
+ss.setdefault("readiness", None)
+ss.setdefault("vehicle_details", None)
+ss.setdefault("route_result", None)
+ss.setdefault("signal_result", None)
 
 # ---------------------------- DESIGN SYSTEM ----------------------------
 st.markdown("""
@@ -92,14 +100,21 @@ hr {border-color:#e9edf3;}
 </style>
 """, unsafe_allow_html=True)
 
+# ---------------------------- ADMIN SIDEBAR VISIBILITY ----------------------------
+st.markdown("""
+<style>
+section[data-testid="stSidebar"] { min-width: 340px !important; }
+section[data-testid="stSidebar"] > div { width: 340px !important; }
+</style>
+""", unsafe_allow_html=True)
+
 # ---------------------------- TOP-LEFT PROFILE / ADMIN ENTRY ----------------------------
 profile_col, spacer_col = st.columns([1.4, 8.6])
 with profile_col:
     if st.button("👤 Admin", key="open_admin_profile", help="Open the private admin dashboard"):
-        ss.show_admin_panel = not ss.show_admin_panel
+        # Always open the dashboard; closing is handled from inside the sidebar.
+        ss.show_admin_panel = True
         st.rerun()
-    if ss.get("show_admin_panel", False):
-        st.caption("Admin panel is open below the main page content — scroll down to the Admin Dashboard.")
 
 # ---------------------------- THEME TOGGLE ----------------------------
 if "site_theme" not in st.session_state:
@@ -374,6 +389,37 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
+# ---------------------------- ADMIN BUTTON CONTRAST FIX ----------------------------
+st.markdown("""
+<style>
+/* Keep the Admin button readable in both Light and Dark themes. */
+.stApp .st-key-open_admin_profile button,
+.stApp div[data-testid="stButton"] button[title="Open the private admin dashboard"] {
+    background: #ffffff !important;
+    color: #172033 !important;
+    -webkit-text-fill-color: #172033 !important;
+    border: 1px solid #cbd5e1 !important;
+    border-radius: 12px !important;
+    min-height: 48px !important;
+    padding: 0 16px !important;
+    font-weight: 800 !important;
+    box-shadow: 0 4px 14px rgba(23,32,51,.10) !important;
+}
+.stApp .st-key-open_admin_profile button p,
+.stApp .st-key-open_admin_profile button span,
+.stApp div[data-testid="stButton"] button[title="Open the private admin dashboard"] p,
+.stApp div[data-testid="stButton"] button[title="Open the private admin dashboard"] span {
+    color: #172033 !important;
+    -webkit-text-fill-color: #172033 !important;
+}
+.stApp .st-key-open_admin_profile button:hover,
+.stApp div[data-testid="stButton"] button[title="Open the private admin dashboard"]:hover {
+    background: #eef3fa !important;
+    border-color: #94a3b8 !important;
+}
+</style>
+""", unsafe_allow_html=True)
+
 # ---------------------------- DATA & HELPERS ----------------------------
 COUNTRIES = {
     "India": "in", "United States": "us", "United Kingdom": "gb",
@@ -401,6 +447,12 @@ ss.setdefault("show_ai_audio", False)
 ss.setdefault("show_admin_panel", False)
 ss.setdefault("admin_unlocked", False)
 ss.setdefault("roadguard_session_id", str(uuid.uuid4()))
+ss.setdefault("incident", None)
+ss.setdefault("handover", None)
+ss.setdefault("readiness", None)
+ss.setdefault("vehicle_details", None)
+ss.setdefault("route_result", None)
+ss.setdefault("signal_result", None)
 
 # Privacy-conscious analytics: no names, phone numbers, IP addresses, exact addresses,
 # GPS coordinates, or full AI prompts are stored. Only aggregate event categories are saved.
@@ -500,29 +552,31 @@ def geocode(place, code):
         pass
     return None
 
-# ---------------------------- HEADER / HERO ----------------------------
+# ---------------------------- ROAD GUARD LOGO (REPLACES HERO BANNER) ----------------------------
+# This is the user's first uploaded Road Guard logo image, embedded directly in this file.
+ROAD_GUARD_LOGO_B64 = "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"
 st.markdown("""
-<div class="navline">
-  <div class="brand"><div class="brand-mark">R</div>ROAD GUARD</div>
-  <div class="nav-right">Emergency assistance • Location services</div>
-</div>
-<div class="hero" id="roadguard-hero">
-  <div class="hero-kicker">ROAD SAFETY • RESPONSE SUPPORT</div>
-  <h1>Help should never be far away.</h1>
-  <p>Find nearby emergency services, view the location map and prepare an emergency message — all from one simple place.</p>
-</div>
+<style>
+.roadguard-logo-image {
+    display: block;
+    width: 442px;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+    margin: 8px 0 26px 0;
+}
+</style>
+<img class="roadguard-logo-image"
+     src="data:image/webp;base64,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"
+     alt="Road Guard">
 """, unsafe_allow_html=True)
 
-# ---------------------------- EMERGENCY ACCESS ----------------------------
-left, right = st.columns([1.5, 1], gap="large")
-with left:
-    st.markdown("""
-    <div class="emergency">
-      <h3>Need immediate emergency assistance?</h3>
-      <p>In India, call the national emergency number. Do not rely on this demo website for dispatch.</p>
-    </div>""", unsafe_allow_html=True)
-with right:
-    st.link_button("☎  Call India Emergency — 112", "tel:112", use_container_width=True)
+# ---------------------------- CENTRED EMERGENCY CALL ----------------------------
+# The separate "Need immediate emergency assistance?" information box is removed.
+# Keep the 112 call action centred and prominent on the home page.
+call_left, call_center, call_right = st.columns([1, 1.6, 1], gap="large")
+with call_center:
+    st.link_button("☎  EMERGENCY CALL — 112", "tel:112", use_container_width=True)
 
 # ---------------------------- LOCATION ----------------------------
 st.markdown('<div class="section-head"><div><h2>Find help around you</h2><p>Choose your location to see nearby emergency facilities.</p></div></div>', unsafe_allow_html=True)
@@ -632,6 +686,315 @@ with st.container(border=True):
             st.link_button("Open WhatsApp", f"https://wa.me/{number}?text={encoded}", use_container_width=True)
     else:
         st.caption("Enter a contact number to enable the message shortcuts.")
+
+
+# ---------------------------- CRASH RESPONSE WORKSPACE ----------------------------
+# Uses the same selected location and verified-by-project CSV service list as the main app.
+lat, lng = ss.my_loc["lat"], ss.my_loc["lng"]
+location_label = ss.my_loc["label"]
+nearby_hospitals = []
+for hospital in nearby("hospital", 20):
+    hospital["distance"] = hospital["km"]
+    nearby_hospitals.append(hospital)
+
+st.markdown('<div class="section-head"><div><h2>Crash response workspace</h2><p>Simulation and information-capture tools for the student prototype.</p></div></div>', unsafe_allow_html=True)
+st.warning(
+    "Prototype only. Crash signals are simulated, facility readiness is not live-verified, "
+    "and this website does not send alerts or dispatch emergency services. "
+    "In India, call 112 for an immediate emergency."
+)
+
+(
+    detection_tab, alert_tab, routing_tab,
+    responder_tab, trauma_tab, vehicle_tab
+) = st.tabs([
+    "Crash detection", "Emergency alert", "Ambulance route",
+    "First responder", "Trauma readiness", "Vehicle safety"
+])
+
+with detection_tab:
+    st.subheader("Simulated crash signal")
+    st.caption("Synthetic data only; phone or vehicle sensors are not connected.")
+    scenario = st.selectbox(
+        "Choose signal scenario",
+        ["Crash-like impact", "Road bump", "Phone drop", "Normal travel"],
+        key="signal_scenario"
+    )
+    if st.button("Generate signal", key="generate_signal"):
+        signal = [1.0 + 0.08 * math.sin(i * 0.7) for i in range(60)]
+        impact_index = 30
+        if scenario == "Crash-like impact":
+            signal[impact_index:impact_index + 3] = [5.4, 2.8, 1.9]
+            for i in range(impact_index + 3, 60):
+                signal[i] = 1.0 + 0.04 * math.sin(i * 0.8)
+        elif scenario == "Road bump":
+            signal[impact_index:impact_index + 2] = [3.9, 2.2]
+            for i in range(impact_index + 3, 60):
+                signal[i] = 1.0 + 0.35 * math.sin(i * 1.9)
+        elif scenario == "Phone drop":
+            signal[impact_index - 5:impact_index] = [0.2] * 5
+            signal[impact_index:impact_index + 2] = [5.0, 2.0]
+
+        peak_index = max(range(len(signal)), key=lambda i: signal[i])
+        peak_g = signal[peak_index]
+        before = signal[max(0, peak_index - 5):peak_index]
+        after = signal[peak_index + 3:peak_index + 13]
+        avg_after = sum(after) / len(after) if after else 0
+        variance_after = (
+            sum((value - avg_after) ** 2 for value in after) / len(after)
+            if after else 999
+        )
+        std_after = math.sqrt(variance_after)
+        freefall_before = bool(before) and min(before) < 0.5
+        stillness_after = (
+            len(after) == 10 and std_after <= 0.22
+            and abs(avg_after - 1.0) <= 0.3
+        )
+        possible_crash = peak_g >= 3.5 and not freefall_before and stillness_after
+
+        if freefall_before:
+            explanation = "Free-fall signal before impact; this may be a phone drop."
+        elif peak_g < 3.5:
+            explanation = "The demo impact signal did not cross the threshold."
+        elif not stillness_after:
+            explanation = "Movement continued after impact; this may be a bump."
+        else:
+            explanation = "Possible crash pattern. Human review is required."
+
+        ss.signal_result = {
+            "signal": signal, "scenario": scenario,
+            "peak_g": round(peak_g, 2),
+            "possible_crash": possible_crash,
+            "explanation": explanation
+        }
+
+    result = ss.get("signal_result")
+    if result:
+        st.line_chart({"Simulated acceleration (g)": result["signal"]})
+        st.metric("Peak signal", f'{result["peak_g"]} g')
+        st.info(result["explanation"])
+        if result["possible_crash"]:
+            incident_location = st.text_input(
+                "Incident location", value=location_label, key="incident_location"
+            )
+            if st.button("Create demo incident", key="create_incident"):
+                ss.incident = {
+                    "id": "RG-" + uuid.uuid4().hex[:6].upper(),
+                    "location": incident_location.strip() or location_label,
+                    "time": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
+                    "scenario": result["scenario"],
+                    "peak_g": result["peak_g"],
+                    "status": "Needs human review"
+                }
+                st.success("Demo incident created.")
+        else:
+            st.caption("No demo incident created from this signal.")
+    st.caption("Thresholds are illustrative, not validated for real crash detection.")
+
+with alert_tab:
+    st.subheader("Emergency alert preview")
+    incident = ss.incident
+    if not incident:
+        st.info("Create a demo incident from the Crash detection tab first.")
+    else:
+        st.write(f'**{incident["id"]}** · {incident["location"]} · {incident["status"]}')
+        injury = st.selectbox(
+            "Injury report",
+            ["Unknown — confirmation needed", "Injury reported", "No injury reported"],
+            key="alert_injury"
+        )
+        occupants = st.selectbox(
+            "Occupants indicated", ["Unknown", "1", "2", "3", "4 or more"],
+            key="alert_occupants"
+        )
+        vehicle_signal = st.selectbox(
+            "Vehicle safety signal",
+            ["Unknown", "Airbag signal reported", "Seatbelt signal available",
+             "Multiple occupants indicated"],
+            key="alert_vehicle_signal"
+        )
+        alert_message = (
+            f"ROAD GUARD DEMO ALERT\nIncident: {incident['id']}\n"
+            f"Location: {incident['location']}\nTime: {incident['time']}\n"
+            f"Signal: {incident['peak_g']} g (simulated)\n"
+            f"Injury report: {injury}\nOccupants indicated: {occupants}\n"
+            f"Vehicle signal: {vehicle_signal}\n"
+            "Verify details and follow official emergency procedures.\n"
+            "DEMO ONLY — NOT SENT"
+        )
+        st.code(alert_message, language=None)
+        st.caption("This preview does not send an alert or dispatch a responder.")
+
+with routing_tab:
+    st.subheader("Road route estimate")
+    st.caption("Uses a public demo routing service. Live traffic and ambulance locations are not connected.")
+    if not nearby_hospitals:
+        st.info("No hospital coordinates are available. Add hospital records to data/services.csv.")
+    else:
+        destination_name = st.selectbox(
+            "Destination hospital",
+            [h["name"] for h in nearby_hospitals],
+            key="route_destination"
+        )
+        destination = next(h for h in nearby_hospitals if h["name"] == destination_name)
+        st.caption(f'Approx. straight-line distance: {destination["distance"]:.1f} km')
+        if st.button("Estimate road route", key="estimate_road_route"):
+            route_url = (
+                "https://router.project-osrm.org/route/v1/driving/"
+                f'{lng},{lat};{destination["lng"]},{destination["lat"]}'
+            )
+            try:
+                response = requests.get(
+                    route_url,
+                    params={"overview": "full", "geometries": "geojson"},
+                    timeout=12
+                )
+                response.raise_for_status()
+                routes = response.json().get("routes", [])
+                if routes:
+                    ss.route_result = {
+                        "destination": destination_name,
+                        "route": routes[0],
+                        "hospital": destination
+                    }
+                else:
+                    ss.route_result = None
+                    st.error("Routing service returned no route.")
+            except requests.RequestException as error:
+                ss.route_result = None
+                st.error(f"Route estimate unavailable: {error}")
+
+        route_result = ss.route_result
+        if route_result and route_result["destination"] == destination_name:
+            route = route_result["route"]
+            distance_col, time_col = st.columns(2)
+            distance_col.metric("Estimated road distance", f'{route["distance"] / 1000:.1f} km')
+            time_col.metric("Estimated travel time", f'{route["duration"] / 60:.0f} min')
+            route_map = folium.Map(location=[lat, lng], zoom_start=11, tiles="OpenStreetMap")
+            folium.Marker([lat, lng], tooltip="Selected incident location",
+                          icon=folium.Icon(color="red")).add_to(route_map)
+            folium.Marker(
+                [destination["lat"], destination["lng"]],
+                tooltip=destination_name, icon=folium.Icon(color="green")
+            ).add_to(route_map)
+            points = [[lat_value, lng_value]
+                      for lng_value, lat_value in route["geometry"]["coordinates"]]
+            folium.PolyLine(points, color="#e5484d", weight=5).add_to(route_map)
+            st_folium(
+                route_map, height=350, use_container_width=True,
+                key="roadguard_route_map", returned_objects=[]
+            )
+
+with responder_tab:
+    st.subheader("First-responder handover")
+    st.caption("Scene information capture only; no medical treatment instructions.")
+    incident = ss.incident
+    if incident:
+        st.write(f'Incident: **{incident["id"]}** · {incident["location"]}')
+    else:
+        st.write(f"Selected location: **{location_label}**")
+    with st.form("handover_form"):
+        hazards = st.multiselect(
+            "Reported scene hazards",
+            ["Moving traffic", "Fire or smoke", "Fuel or fluid spill",
+             "Unstable vehicle", "Electrical hazard", "No hazard reported", "Unknown"]
+        )
+        road_access = st.selectbox(
+            "Road access", ["Unknown", "Appears clear", "Partly blocked", "Blocked"]
+        )
+        people_needing_help = st.selectbox(
+            "People reported needing help", ["Unknown", "1", "2", "3", "4 or more"]
+        )
+        handover_note = st.text_area(
+            "Short handover note", placeholder="Add incident facts for responder coordination."
+        )
+        save_handover = st.form_submit_button("Save demo handover")
+    if save_handover:
+        ss.handover = {
+            "incident_id": incident["id"] if incident else "Not linked",
+            "hazards": hazards, "road_access": road_access,
+            "people_reported": people_needing_help,
+            "note": handover_note.strip(),
+            "time": datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+        }
+        st.success("Demo handover saved. It has not been sent.")
+    if ss.handover:
+        with st.expander("Latest demo handover"):
+            st.json(ss.handover)
+
+with trauma_tab:
+    st.subheader("Trauma-care readiness")
+    st.warning(
+        "The service dataset has no live beds, ICU or trauma-team data. "
+        "Entries here are demo operator reports only."
+    )
+    if not nearby_hospitals:
+        st.info("No hospital records are available for a readiness report.")
+    else:
+        hospital_name = st.selectbox(
+            "Hospital", [h["name"] for h in nearby_hospitals],
+            key="readiness_hospital"
+        )
+        with st.form("readiness_form"):
+            readiness_status = st.selectbox(
+                "Reported receiving status",
+                ["Unknown / not verified", "Reported accepting",
+                 "Reported limited", "Reported unavailable"]
+            )
+            capabilities = st.multiselect(
+                "Reported capabilities — verify directly",
+                ["Emergency department", "Trauma team", "Emergency surgery",
+                 "ICU", "Blood bank", "Imaging"]
+            )
+            status_source = st.text_input(
+                "Source / last checked", placeholder="Example: dispatcher check and time"
+            )
+            save_readiness = st.form_submit_button("Save demo readiness")
+        if save_readiness:
+            ss.readiness = {
+                "hospital": hospital_name, "status": readiness_status,
+                "capabilities": capabilities,
+                "source": status_source.strip() or "Not provided",
+                "updated": datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+            }
+            st.success("Demo readiness saved. No message was sent.")
+    if ss.readiness:
+        st.json(ss.readiness)
+
+with vehicle_tab:
+    st.subheader("Vehicle and occupant details")
+    st.caption("These indicators can give responders context; they do not prove crash severity.")
+    with st.form("vehicle_form"):
+        vehicle_type = st.selectbox(
+            "Vehicle type", ["Unknown", "Car", "Motorcycle", "Bus", "Truck", "Other"]
+        )
+        restraint = st.selectbox(
+            "Seatbelt / helmet signal",
+            ["Unknown", "Seatbelt signal reported", "No seatbelt signal reported",
+             "Helmet use reported"]
+        )
+        airbag = st.selectbox(
+            "Airbag signal", ["Unknown", "Deployment reported", "No deployment reported"]
+        )
+        occupant_count = st.selectbox(
+            "Occupants indicated", ["Unknown", "1", "2", "3", "4 or more"]
+        )
+        battery_hazard = st.selectbox(
+            "EV / battery hazard signal",
+            ["Unknown", "No hazard reported", "Battery hazard reported"]
+        )
+        save_vehicle = st.form_submit_button("Save demo vehicle details")
+    if save_vehicle:
+        ss.vehicle_details = {
+            "vehicle_type": vehicle_type, "restraint": restraint,
+            "airbag": airbag, "occupants": occupant_count,
+            "battery_hazard": battery_hazard,
+            "updated": datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+        }
+        st.success("Demo vehicle details saved.")
+    if ss.vehicle_details:
+        st.json(ss.vehicle_details)
+
 
 # ---------------------------- AI + MULTILINGUAL VOICE ASSISTANT ----------------------------
 st.markdown('<div class="section-head"><div><h2>Road Guard AI Assistant</h2><p>Type or speak in English, Tamil or Hindi.</p></div></div>', unsafe_allow_html=True)
@@ -896,162 +1259,212 @@ with st.container(border=True):
             else:
                 st.caption("For spoken replies, install gTTS using: py -m pip install gTTS")
 
-    # Speaker control for the latest successful assistant response.
+    # Play the latest AI response from a real browser click.
+    # This avoids st.audio(key=...), which Streamlit does not support.
     if ss.last_tts_audio:
-        speaker_col, note_col = st.columns([1.7, 4.3], vertical_alignment="center")
-        with speaker_col:
-            if st.button("🔊 Speak answer", key="roadguard_speak_answer",
-                         help="Play the latest AI response aloud", use_container_width=True):
-                ss.show_ai_audio = True
-        with note_col:
-            st.caption(f"Tap to hear the latest answer in {selected_language}. Tamil voice uses gTTS language code ta.")
-        if ss.get("show_ai_audio", False):
-            # Autoplay is attempted after the user's speaker-button click.
-            # Some browsers may still require pressing Play in the audio player.
-            st.audio(ss.last_tts_audio, format="audio/mp3", autoplay=False)
-            if st.button("↻ Replay answer", key="roadguard_replay_voice"):
-                st.audio(ss.last_tts_audio, format="audio/mp3", autoplay=True, key="roadguard_audio_replay_player")
+        audio_b64 = base64.b64encode(ss.last_tts_audio).decode("ascii")
+        st.markdown(f"**🔊 Latest answer — {ss.last_tts_language}**")
+        components.html(
+            f"""
+            <div style="font-family:Arial,sans-serif;display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
+              <button id="roadGuardPlayButton"
+                style="background:#e5484d;color:#fff;border:0;border-radius:10px;padding:12px 18px;font-weight:700;cursor:pointer;">
+                🔊 Speak answer
+              </button>
+              <span id="roadGuardAudioStatus" style="font-size:13px;color:#687386;">
+                Tap to hear the latest AI answer.
+              </span>
+              <audio id="roadGuardAudio" preload="auto"
+                src="data:audio/mp3;base64,{audio_b64}"></audio>
+            </div>
+            <script>
+              const playButton = document.getElementById("roadGuardPlayButton");
+              const audioPlayer = document.getElementById("roadGuardAudio");
+              const audioStatus = document.getElementById("roadGuardAudioStatus");
+              playButton.addEventListener("click", async () => {{
+                try {{
+                  audioPlayer.currentTime = 0;
+                  await audioPlayer.play();
+                  audioStatus.textContent = "Playing…";
+                }} catch (error) {{
+                  audioStatus.textContent = "Playback blocked. Check browser audio permissions.";
+                }}
+              }});
+              audioPlayer.addEventListener("ended", () => {{
+                audioStatus.textContent = "Finished. Tap Speak answer to replay.";
+              }});
+            </script>
+            """,
+            height=72,
+        )
     elif not HAS_TTS:
-        st.info("AI voice output package is missing. Install it with: py -m pip install gTTS")
+        st.info("AI voice output package is missing. Add gTTS to requirements.txt and redeploy.")
 
     if st.button("Clear chat", key="roadguard_clear_chat"):
         ss.ai_chat_history = []
         ss.last_tts_audio = None
+        ss.last_tts_language = "en"
+        ss.show_ai_audio = False
         st.rerun()
 
     st.caption("AI answers are informational only. In an immediate emergency, call 112 in India. This assistant does not contact or dispatch emergency services.")
 
-# ---------------------------- PRIVATE ADMIN ANALYTICS ----------------------------
+# ---------------------------- PRIVATE ADMIN ANALYTICS (LEFT SIDEBAR) ----------------------------
 if ss.get("show_admin_panel", False):
-    # Keep the admin area readable regardless of the website's Light/Dark theme.
-    st.markdown("""
-    <style>
-    /* Admin dashboard: force a readable light surface in either app theme. */
-    div[class*="roadguard_admin_panel"] {
-        background: #ffffff !important;
-        color: #172033 !important;
-        border-color: #dbe3ee !important;
-        color-scheme: light !important;
-    }
-    div[class*="roadguard_admin_panel"] *,
-    div[class*="roadguard_admin_panel"] p,
-    div[class*="roadguard_admin_panel"] label,
-    div[class*="roadguard_admin_panel"] span,
-    div[class*="roadguard_admin_panel"] small,
-    div[class*="roadguard_admin_panel"] [data-testid="stMarkdownContainer"] * {
-        color: #172033 !important;
-        -webkit-text-fill-color: #172033 !important;
-        opacity: 1 !important;
-    }
-    div[class*="roadguard_admin_panel"] input {
-        background: #ffffff !important;
-        color: #172033 !important;
-        -webkit-text-fill-color: #172033 !important;
-        border: 1px solid #cbd5e1 !important;
-        color-scheme: light !important;
-    }
-    div[class*="roadguard_admin_panel"] [data-testid="stMetric"] {
-        background: #f3f6fb !important;
-        border: 1px solid #dbe3ee !important;
-        border-radius: 12px !important;
-        padding: 12px !important;
-    }
-    div[class*="roadguard_admin_panel"] [data-testid="stMetricValue"],
-    div[class*="roadguard_admin_panel"] [data-testid="stMetricLabel"] {
-        color: #172033 !important;
-        -webkit-text-fill-color: #172033 !important;
-    }
-    div[class*="roadguard_admin_panel"] div[data-testid="stDataFrame"],
-    div[class*="roadguard_admin_panel"] [data-testid="stTable"] {
-        background: #ffffff !important;
-        color: #172033 !important;
-        color-scheme: light !important;
-    }
-    div[class*="roadguard_admin_panel"] div.stButton > button {
-        background: #172033 !important;
-        color: #ffffff !important;
-        -webkit-text-fill-color: #ffffff !important;
-        border: 1px solid #172033 !important;
-        border-radius: 10px !important;
-        font-weight: 700 !important;
-    }
-    div[class*="roadguard_admin_panel"] div.stButton > button[kind="primary"] {
-        background: #e5484d !important;
-        color: #ffffff !important;
-        -webkit-text-fill-color: #ffffff !important;
-        border-color: #e5484d !important;
-    }
-    div[data-testid="stAudio"] {
-        background: #ffffff !important;
-        border: 1px solid #dbe3ee !important;
-        border-radius: 12px !important;
-        padding: 6px !important;
-        color-scheme: light !important;
-    }
-    </style>
-    """, unsafe_allow_html=True)
-    st.markdown('<div class="section-head"><div><h2>👤 Admin Dashboard</h2><p>Private, aggregate website activity analytics.</p></div></div>', unsafe_allow_html=True)
-    try:
-        admin_password = str(st.secrets.get("ADMIN_PASSWORD", "")).strip()
-    except Exception:
-        admin_password = ""
-    if not admin_password:
-        admin_password = os.getenv("ADMIN_PASSWORD", "").strip()
-
-    with st.container(key="roadguard_admin_panel", border=True):
+    with st.sidebar:
+        st.markdown("### 👤 Admin Dashboard")
+        if st.button("✕ Close admin panel", key="close_admin_sidebar"):
+            ss.show_admin_panel = False
+            st.rerun()
+        st.divider()
+        # Keep the admin area readable regardless of the website's Light/Dark theme.
+        st.markdown("""
+        <style>
+        /* Admin sidebar heading and controls must stay readable in dark mode. */
+        section[data-testid="stSidebar"] h3,
+        section[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] h3 {
+            color: #ffffff !important;
+            -webkit-text-fill-color: #ffffff !important;
+            opacity: 1 !important;
+            font-size: 1.25rem !important;
+            font-weight: 800 !important;
+        }
+        section[data-testid="stSidebar"] .st-key-close_admin_sidebar button {
+            background: #ffffff !important;
+            color: #172033 !important;
+            -webkit-text-fill-color: #172033 !important;
+            border: 1px solid #dbe3ee !important;
+        }
+        section[data-testid="stSidebar"] .st-key-close_admin_sidebar button p,
+        section[data-testid="stSidebar"] .st-key-close_admin_sidebar button span {
+            color: #172033 !important;
+            -webkit-text-fill-color: #172033 !important;
+        }
+        /* Admin dashboard: force a readable light surface in either app theme. */
+        .stApp .st-key-roadguard_admin_panel {
+            background: #ffffff !important;
+            color: #172033 !important;
+            border-color: #dbe3ee !important;
+            color-scheme: light !important;
+        }
+        .stApp .st-key-roadguard_admin_panel *,
+        .stApp .st-key-roadguard_admin_panel p,
+        .stApp .st-key-roadguard_admin_panel label,
+        .stApp .st-key-roadguard_admin_panel span,
+        .stApp .st-key-roadguard_admin_panel small,
+        .stApp .st-key-roadguard_admin_panel [data-testid="stMarkdownContainer"] * {
+            color: #172033 !important;
+            -webkit-text-fill-color: #172033 !important;
+            opacity: 1 !important;
+        }
+        .stApp .st-key-roadguard_admin_panel input {
+            background: #ffffff !important;
+            color: #172033 !important;
+            -webkit-text-fill-color: #172033 !important;
+            border: 1px solid #cbd5e1 !important;
+            color-scheme: light !important;
+        }
+        .stApp .st-key-roadguard_admin_panel [data-testid="stMetric"] {
+            background: #f3f6fb !important;
+            border: 1px solid #dbe3ee !important;
+            border-radius: 12px !important;
+            padding: 12px !important;
+        }
+        .stApp .st-key-roadguard_admin_panel [data-testid="stMetricValue"],
+        .stApp .st-key-roadguard_admin_panel [data-testid="stMetricLabel"] {
+            color: #172033 !important;
+            -webkit-text-fill-color: #172033 !important;
+        }
+        .stApp .st-key-roadguard_admin_panel div[data-testid="stDataFrame"],
+        .stApp .st-key-roadguard_admin_panel [data-testid="stTable"] {
+            background: #ffffff !important;
+            color: #172033 !important;
+            color-scheme: light !important;
+        }
+        .stApp .st-key-roadguard_admin_panel div.stButton > button {
+            background: #172033 !important;
+            color: #ffffff !important;
+            -webkit-text-fill-color: #ffffff !important;
+            border: 1px solid #172033 !important;
+            border-radius: 10px !important;
+            font-weight: 700 !important;
+        }
+        .stApp .st-key-roadguard_admin_panel div.stButton > button[kind="primary"] {
+            background: #e5484d !important;
+            color: #ffffff !important;
+            -webkit-text-fill-color: #ffffff !important;
+            border-color: #e5484d !important;
+        }
+        div[data-testid="stAudio"] {
+            background: #ffffff !important;
+            border: 1px solid #dbe3ee !important;
+            border-radius: 12px !important;
+            padding: 6px !important;
+            color-scheme: light !important;
+        }
+        </style>
+        """, unsafe_allow_html=True)
+        st.caption("Private, aggregate website activity analytics.")
+        try:
+            admin_password = str(st.secrets.get("ADMIN_PASSWORD", "")).strip()
+        except Exception:
+            admin_password = ""
         if not admin_password:
-            st.warning("Admin access is not configured. Add ADMIN_PASSWORD to .streamlit/secrets.toml before using this dashboard.")
-        elif not ss.get("admin_unlocked", False):
-            entered_password = st.text_input("Admin password", type="password", key="roadguard_admin_password")
-            if st.button("Unlock admin dashboard", key="roadguard_admin_unlock", type="primary"):
-                ss.admin_unlocked = entered_password == admin_password
-                if not ss.admin_unlocked:
-                    st.error("Incorrect password.")
-                else:
-                    st.rerun()
-        else:
-            top_a, top_b = st.columns([5, 1])
-            with top_a:
-                st.success("Admin access enabled")
-            with top_b:
-                if st.button("Lock", key="roadguard_admin_lock"):
-                    ss.admin_unlocked = False
-                    st.rerun()
-            try:
-                with analytics_connection() as conn:
-                    total_visits = conn.execute("SELECT COUNT(*) FROM visits").fetchone()[0]
-                    total_events = conn.execute("SELECT COUNT(*) FROM events").fetchone()[0]
-                    service_stats = conn.execute(
-                        "SELECT category, COUNT(*) FROM events WHERE event_type='service_category_view' GROUP BY category ORDER BY COUNT(*) DESC"
-                    ).fetchall()
-                    location_stats = conn.execute(
-                        "SELECT detail, COUNT(*) FROM events WHERE event_type='location_search' GROUP BY detail ORDER BY COUNT(*) DESC LIMIT 15"
-                    ).fetchall()
-                    question_stats = conn.execute(
-                        "SELECT category, COUNT(*) FROM events WHERE event_type='ai_question' GROUP BY category ORDER BY COUNT(*) DESC"
-                    ).fetchall()
-                m1, m2 = st.columns(2)
-                m1.metric("Website sessions", total_visits)
-                m2.metric("Recorded interactions", total_events)
-                st.markdown("**Emergency service categories viewed**")
-                if service_stats:
-                    st.dataframe([{"Category": row[0], "Views": row[1]} for row in service_stats], use_container_width=True, hide_index=True)
-                else:
-                    st.caption("No service category views recorded yet.")
-                st.markdown("**Location searches (city/country only)**")
-                if location_stats:
-                    st.dataframe([{"City / Country": row[0], "Searches": row[1]} for row in location_stats], use_container_width=True, hide_index=True)
-                else:
-                    st.caption("No location searches recorded yet.")
-                st.markdown("**AI question topics (not the actual questions)**")
-                if question_stats:
-                    st.dataframe([{"Topic": row[0], "Questions": row[1]} for row in question_stats], use_container_width=True, hide_index=True)
-                else:
-                    st.caption("No AI question topics recorded yet.")
-                st.caption("Privacy: visitor names, IP addresses, phone numbers, exact addresses, GPS coordinates and full AI questions are not stored. Session counts are not verified unique people. Emergency calls cannot be confirmed by this website.")
-            except Exception as exc:
-                st.error(f"Could not load analytics: {str(exc)[:180]}")
+            admin_password = os.getenv("ADMIN_PASSWORD", "").strip()
 
+        with st.container(key="roadguard_admin_panel", border=True):
+            if not admin_password:
+                st.warning("Admin access is not configured. Add ADMIN_PASSWORD to .streamlit/secrets.toml before using this dashboard.")
+            elif not ss.get("admin_unlocked", False):
+                entered_password = st.text_input("Admin password", type="password", key="roadguard_admin_password")
+                if st.button("Unlock admin dashboard", key="roadguard_admin_unlock", type="primary"):
+                    ss.admin_unlocked = entered_password == admin_password
+                    if not ss.admin_unlocked:
+                        st.error("Incorrect password.")
+                    else:
+                        st.rerun()
+            else:
+                top_a, top_b = st.columns([5, 1])
+                with top_a:
+                    st.success("Admin access enabled")
+                with top_b:
+                    if st.button("Lock", key="roadguard_admin_lock"):
+                        ss.admin_unlocked = False
+                        st.rerun()
+                try:
+                    with analytics_connection() as conn:
+                        total_visits = conn.execute("SELECT COUNT(*) FROM visits").fetchone()[0]
+                        total_events = conn.execute("SELECT COUNT(*) FROM events").fetchone()[0]
+                        service_stats = conn.execute(
+                            "SELECT category, COUNT(*) FROM events WHERE event_type='service_category_view' GROUP BY category ORDER BY COUNT(*) DESC"
+                        ).fetchall()
+                        location_stats = conn.execute(
+                            "SELECT detail, COUNT(*) FROM events WHERE event_type='location_search' GROUP BY detail ORDER BY COUNT(*) DESC LIMIT 15"
+                        ).fetchall()
+                        question_stats = conn.execute(
+                            "SELECT category, COUNT(*) FROM events WHERE event_type='ai_question' GROUP BY category ORDER BY COUNT(*) DESC"
+                        ).fetchall()
+                    m1, m2 = st.columns(2)
+                    m1.metric("Website sessions", total_visits)
+                    m2.metric("Recorded interactions", total_events)
+                    st.markdown("**Emergency service categories viewed**")
+                    if service_stats:
+                        st.dataframe([{"Category": row[0], "Views": row[1]} for row in service_stats], use_container_width=True, hide_index=True)
+                    else:
+                        st.caption("No service category views recorded yet.")
+                    st.markdown("**Location searches (city/country only)**")
+                    if location_stats:
+                        st.dataframe([{"City / Country": row[0], "Searches": row[1]} for row in location_stats], use_container_width=True, hide_index=True)
+                    else:
+                        st.caption("No location searches recorded yet.")
+                    st.markdown("**AI question topics (not the actual questions)**")
+                    if question_stats:
+                        st.dataframe([{"Topic": row[0], "Questions": row[1]} for row in question_stats], use_container_width=True, hide_index=True)
+                    else:
+                        st.caption("No AI question topics recorded yet.")
+                    st.caption("Privacy: visitor names, IP addresses, phone numbers, exact addresses, GPS coordinates and full AI questions are not stored. Session counts are not verified unique people. Emergency calls cannot be confirmed by this website.")
+                except Exception as exc:
+                    st.error(f"Could not load analytics: {str(exc)[:180]}")
 st.markdown("""
 <div class="info-strip"><b>Important:</b> Road Guard is a student prototype. Location and facility details depend on device permission and the supplied dataset. Distances are estimates; phone numbers and service availability must be verified. This app does not confirm a crash or dispatch emergency teams.</div>
 <div style="text-align:center;color:#8993a2;font-size:12px;padding:12px 0 0">ROAD GUARD · Emergency response support</div>

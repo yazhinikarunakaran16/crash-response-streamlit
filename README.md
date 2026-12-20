@@ -286,3 +286,10 @@ Road Safety Hackathon 2027
 
 - **Live Application:** [NEXORA – Crash Response System](https://crash-response-app-ehmqkhhp7vsfbrtbwdm6us.streamlit.app/)
 - **GitHub Repository:** [View Source Code](https://github.com/yazhinikarunakaran16/crash-response-streamlit)
+## 🔗 Project Links
+
+- **Live Application:** https://crash-response-app-ehmqkhhp7vsfbrtbwdm6us.streamlit.app/
+- **GitHub Repository:** https://github.com/yazhinikarunakaran16/crash-response-streamlit
+- **Complete Project ZIP:** https://drive.google.com/file/d/1Gl5zOnsw1yT2PR9PJZB7B8Yb3ANviWiA/view?usp=sharing
+- **Demo Video:** https://drive.google.com/file/d/1f3t4A4AfCTNCOXChgy361c5HRY-ZX4xz/view?usp=sharing
+- **Pitch Deck:** https://docs.google.com/presentation/d/15tJ-nhD_MyXs3mHlHbC80aTZUAJJkSLY/edit?usp=sharing

@@ -68,6 +68,9 @@ html, body, [class*="css"] { font-family:'DM Sans',sans-serif; }
 .block-container { max-width:1280px; padding:1.3rem 2.2rem 3rem; }
 #MainMenu, footer {visibility:hidden;}
 header[data-testid="stHeader"] {background:transparent;}
+/* Hide Streamlit cloud toolbar profile/ellipsis; use the in-app Admin Panel button instead. */
+div[data-testid="stToolbar"] {visibility:hidden !important; height:0 !important;}
+[data-testid="stDecoration"] {display:none !important;}
 .brand {display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.3px;font-size:1.12rem;color:#172033;}
 .brand-mark {width:42px;height:42px;border-radius:13px;background:#e5484d;color:white;display:grid;place-items:center;font-size:22px;box-shadow:0 8px 20px #e5484d33;}
 .navline {display:flex;justify-content:space-between;align-items:center;padding:5px 0 22px;border-bottom:1px solid #e6eaf0;margin-bottom:25px;}
@@ -93,6 +96,8 @@ header[data-testid="stHeader"] {background:transparent;}
 .metric-label {font-size:12px;color:#7a8495;text-transform:uppercase;letter-spacing:1px;font-weight:700;}
 .metric-value {font-size:20px;color:#172033;font-weight:800;margin-top:5px;}
 .small-note {color:#8490a0;font-size:12px;line-height:1.5;}
+.alert-empty-state {background:#ffffff !important;color:#263449 !important;border:1px solid #dce3ed;border-left:5px solid #e5484d;border-radius:13px;padding:18px 20px;font-size:15px;font-weight:600;line-height:1.6;box-shadow:0 5px 18px rgba(23,32,51,.06);}
+.alert-empty-state b {color:#172033 !important;}
 div.stButton > button, div.stLinkButton > a {border-radius:11px!important;font-weight:700!important;min-height:44px;}
 div.stButton > button[kind="primary"] {background:#e5484d;border-color:#e5484d;}
 div[data-testid="stTextInput"] input, div[data-testid="stSelectbox"] div[role="combobox"] {border-radius:10px;}
@@ -113,9 +118,9 @@ section[data-testid="stSidebar"] > div { width: 340px !important; }
 if "site_theme" not in st.session_state:
     st.session_state.site_theme = "Light"
 
-admin_col, top_spacer, theme_col = st.columns([1.15, 7.3, 1.55], gap="small")
+admin_col, top_spacer, theme_col = st.columns([1.8, 6.2, 2.0], gap="small")
 with admin_col:
-    if st.button("👤 Admin", key="open_admin_profile", help="Open the private admin dashboard", use_container_width=True):
+    if st.button("👤  Admin Panel", key="open_admin_profile", help="Open the private admin dashboard", use_container_width=True):
         # Always open the dashboard; closing is handled from inside the sidebar.
         ss.show_admin_panel = True
         st.rerun()
@@ -138,6 +143,8 @@ if st.session_state.site_theme == "Dark":
     .emergency {background:#2b2028!important;border-color:#65343d!important;}
     .emergency h3 {color:#ffb8bd!important;}
     .emergency p {color:#e1c4c8!important;}
+.alert-empty-state {background:#ffffff !important;color:#263449 !important;border-color:#cbd5e1 !important;}
+.alert-empty-state b {color:#172033 !important;}
     div[data-testid="stTextInput"] input,div[data-testid="stTextArea"] textarea,
     div[data-testid="stSelectbox"] div[role="combobox"] {background:#1b2a40!important;color:#f2f5fa!important;border-color:#3b4b62!important;}
     .stMarkdown,.stCaption,label {color:#e1e8f2;}
@@ -865,7 +872,10 @@ with alert_tab:
     st.subheader("Emergency alert preview")
     incident = ss.incident
     if not incident:
-        st.info("Create a demo incident from the Crash detection tab first.")
+        st.markdown(
+            """<div class="alert-empty-state">Create a demo incident from the <b>Crash detection</b> tab first.</div>""",
+            unsafe_allow_html=True
+        )
     else:
         st.write(f'**{incident["id"]}** · {incident["location"]} · {incident["status"]}')
         injury = st.selectbox(
